@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T10:54:59.087Z",
+  "generatedAt": "2026-11-30T11:53:37.585Z",
   "source": "hn-ai",
   "count": 20,
   "items": [
     {
-      "id": "aihot-w6aesnkh72hkkxhr4ptrhddd9",
-      "title": "OpenAI 提议以困惑度设共同安全上限，微软公布可比数据",
-      "url": "https://aihot.news/items/w6aesnkh72hkkxhr4ptrhddd9",
-      "hnUrl": "https://aihot.news/story/c5ab5cf5-6316-4ad6-9d74-f0b378a2b064",
+      "id": "aihot-nb4t1ijettogbypr0fbcfcy8q",
+      "title": "谷歌CEO回应账号误封并宣布扩大SMS验证",
+      "url": "https://aihot.news/items/nb4t1ijettogbypr0fbcfcy8q",
+      "hnUrl": "https://aihot.news/story/f7c59047-8182-4d2b-9893-0b5be2f6ec22",
       "domain": "aihot.news",
-      "points": 30,
-      "comments": 7,
-      "publishedAt": "2026-11-23T01:00:23.127Z",
-      "summary": "多源事件：IT之家·人工智能 / X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman) / X：indigo (@indigox) 等 7 家信源",
+      "points": 13,
+      "comments": 1,
+      "publishedAt": "2026-11-30T04:06:57.000Z",
+      "summary": "多源事件：X：Sundar Pichai (@sundarpichai)",
       "source": "AIHOT",
       "tags": [
         "AIHOT",
@@ -21,32 +21,26 @@
       ],
       "hot": true,
       "rank": 1,
-      "sourceCount": 7,
-      "signalCount": 30,
-      "participantCount": 37,
-      "storyUrl": "https://aihot.news/story/c5ab5cf5-6316-4ad6-9d74-f0b378a2b064",
+      "sourceCount": 1,
+      "signalCount": 13,
+      "participantCount": 14,
+      "storyUrl": "https://aihot.news/story/f7c59047-8182-4d2b-9893-0b5be2f6ec22",
       "sourceNames": [
-        "IT之家·人工智能",
-        "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
-        "X：indigo (@indigox)",
-        "TechCrunch：AI（RSS）",
-        "X：Mark Chen（OpenAI 首席研究官，@markchen90）",
-        "X：Dan Hendrycks (@hendrycks)",
-        "X：Noam Brown (@polynoamial)"
+        "X：Sundar Pichai (@sundarpichai)"
       ],
-      "originalUrl": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "sourceName": "TechCrunch：AI（RSS）"
+      "originalUrl": "https://x.com/sundarpichai/status/2127253022636130380",
+      "sourceName": "X：Sundar Pichai (@sundarpichai)"
     },
     {
-      "id": "aihot-vu6fw8wmrs3xcln4u9gwzf1f4",
-      "title": "Lean 社区确认阿尔波格黎曼猜想证明正确",
-      "url": "https://aihot.news/items/vu6fw8wmrs3xcln4u9gwzf1f4",
-      "hnUrl": "https://aihot.news/story/647b0945-9244-4f55-b509-0f3fa0f6fe51",
+      "id": "aihot-ucmxksp2vlzo3c4i307lmp5hz",
+      "title": "Epic CEO 批 Claude 误判研究为蒸馏，Anthropic 回应",
+      "url": "https://aihot.news/items/ucmxksp2vlzo3c4i307lmp5hz",
+      "hnUrl": "https://aihot.news/story/0ee9cdd0-473b-419d-a801-618802c7841e",
       "domain": "aihot.news",
-      "points": 46,
-      "comments": 5,
-      "publishedAt": "2026-11-22T18:37:02.000Z",
-      "summary": "多源事件：Gary Marcus：The Road to AI We Can Trust（RSS） / The Decoder：AI News（RSS） / IT之家·人工智能 等 5 家信源",
+      "points": 13,
+      "comments": 2,
+      "publishedAt": "2026-11-29T02:19:40.183Z",
+      "summary": "多源事件：IT之家·人工智能 / TechCrunch：AI（RSS）",
       "source": "AIHOT",
       "tags": [
         "AIHOT",
@@ -54,30 +48,27 @@
       ],
       "hot": true,
       "rank": 2,
-      "sourceCount": 5,
-      "signalCount": 46,
-      "participantCount": 51,
-      "storyUrl": "https://aihot.news/story/647b0945-9244-4f55-b509-0f3fa0f6fe51",
+      "sourceCount": 2,
+      "signalCount": 13,
+      "participantCount": 15,
+      "storyUrl": "https://aihot.news/story/0ee9cdd0-473b-419d-a801-618802c7841e",
       "sourceNames": [
-        "Gary Marcus：The Road to AI We Can Trust（RSS）",
-        "The Decoder：AI News（RSS）",
         "IT之家·人工智能",
-        "X：Saito 硬地骇客 (@SaitoWu)",
-        "X：Elon Musk (@elonmusk, xAI)"
+        "TechCrunch：AI（RSS）"
       ],
-      "originalUrl": "https://mp.weixin.qq.com/s/8Zi3nfwddzFy6cZsK2_KxA",
-      "sourceName": "公众号：数字生命卡兹克"
+      "originalUrl": "https://www.ithome.com/1/034/067.htm",
+      "sourceName": "IT之家·人工智能"
     },
     {
-      "id": "aihot-d4hhqnlmrclsx7d6idtvq95wz",
-      "title": "智谱发布GLM-5.4旗舰模型并上线Coding Plan",
-      "url": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz",
-      "hnUrl": "https://aihot.news/story/fc5a905b-54af-4de4-9c7c-a366a60a9f84",
+      "id": "aihot-qecdh6fgwlxhw5u0bwlyzjlls",
+      "title": "马斯克称AI推动SpaceX与Tesla融合，WSJ称双方接近全股票合并",
+      "url": "https://aihot.news/items/qecdh6fgwlxhw5u0bwlyzjlls",
+      "hnUrl": "https://aihot.news/story/6dfe479f-98d9-42b7-9cc2-37e77383c4e4",
       "domain": "aihot.news",
-      "points": 11,
-      "comments": 2,
-      "publishedAt": "2026-11-23T10:27:11.000Z",
-      "summary": "多源事件：X：智谱 Z.ai (@Zai_org) / IT之家·人工智能",
+      "points": 7,
+      "comments": 1,
+      "publishedAt": "2026-11-29T21:54:01.000Z",
+      "summary": "多源事件：X：Rohan Paul (@rohanpaul_ai)",
       "source": "AIHOT",
       "tags": [
         "AIHOT",
@@ -85,27 +76,26 @@
       ],
       "hot": true,
       "rank": 3,
-      "sourceCount": 2,
-      "signalCount": 11,
-      "participantCount": 13,
-      "storyUrl": "https://aihot.news/story/fc5a905b-54af-4de4-9c7c-a366a60a9f84",
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
+      "storyUrl": "https://aihot.news/story/6dfe479f-98d9-42b7-9cc2-37e77383c4e4",
       "sourceNames": [
-        "X：智谱 Z.ai (@Zai_org)",
-        "IT之家·人工智能"
+        "X：Rohan Paul (@rohanpaul_ai)"
       ],
-      "originalUrl": "https://mp.weixin.qq.com/s/D-IZr-QaT1or_chminK8IQ",
-      "sourceName": "公众号：智谱（GLM）"
+      "originalUrl": "https://x.com/rohanpaul_ai/status/2123235673117524383",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)"
     },
     {
-      "id": "aihot-y7nk77dxae51qwi826gpmvbho",
-      "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
-      "url": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
-      "hnUrl": "https://aihot.news/story/0cf0f02a-0464-43db-b253-ed1878937b74",
+      "id": "aihot-wxkw4txq9hmpj95l0vlpqt7sn",
+      "title": "OpenAI反诉苹果窃密并施压供应商",
+      "url": "https://aihot.news/items/wxkw4txq9hmpj95l0vlpqt7sn",
+      "hnUrl": "https://aihot.news/story/840b7bfa-805e-41d3-b87e-0ba20fb08d69",
       "domain": "aihot.news",
-      "points": 21,
-      "comments": 3,
-      "publishedAt": "2026-11-23T06:55:25.030Z",
-      "summary": "多源事件：IT之家·人工智能 / X：Clément Delangue（Hugging Face CEO） (@ClementDelangue) / MarkTechPost（RSS）",
+      "points": 12,
+      "comments": 1,
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "summary": "多源事件：TechCrunch：AI（RSS）",
       "source": "AIHOT",
       "tags": [
         "AIHOT",
@@ -113,173 +103,25 @@
       ],
       "hot": true,
       "rank": 4,
-      "sourceCount": 3,
-      "signalCount": 21,
-      "participantCount": 24,
-      "storyUrl": "https://aihot.news/story/0cf0f02a-0464-43db-b253-ed1878937b74",
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
-        "MarkTechPost（RSS）"
-      ],
-      "originalUrl": "https://thinkingmachines.ai/news/inkling-2-mini/",
-      "sourceName": "Thinking Machines Lab：News（网页）"
-    },
-    {
-      "id": "aihot-xriwds9rtl5niekinxe2uwxsu",
-      "title": "特斯拉FSD v15下月推送，马斯克介绍天空箭头导航",
-      "url": "https://aihot.news/items/xriwds9rtl5niekinxe2uwxsu",
-      "hnUrl": "https://aihot.news/story/fcbdc9a0-bdf5-473c-9f26-7a51a8deb2e3",
-      "domain": "aihot.news",
-      "points": 17,
-      "comments": 3,
-      "publishedAt": "2026-11-22T23:40:36.000Z",
-      "summary": "多源事件：X：Dash (@dashhuang) / X：Elon Musk (@elonmusk, xAI) / X：indigo (@indigox)",
-      "source": "AIHOT",
-      "tags": [
-        "AIHOT",
-        "Hot"
-      ],
-      "hot": true,
-      "rank": 5,
-      "sourceCount": 3,
-      "signalCount": 17,
-      "participantCount": 20,
-      "storyUrl": "https://aihot.news/story/fcbdc9a0-bdf5-473c-9f26-7a51a8deb2e3",
-      "sourceNames": [
-        "X：Dash (@dashhuang)",
-        "X：Elon Musk (@elonmusk, xAI)",
-        "X：indigo (@indigox)"
-      ],
-      "originalUrl": "https://x.com/indigox/status/2124264257273643371",
-      "sourceName": "X：indigo (@indigox)"
-    },
-    {
-      "id": "aihot-q0jpjfgyy1mkaupvp0j18y127",
-      "title": "蚂蚁开源首个多模态医疗大模型 LingSante-3.1-air-VL",
-      "url": "https://aihot.news/items/q0jpjfgyy1mkaupvp0j18y127",
-      "hnUrl": "https://aihot.news/story/7a64c34c-2019-47e0-9ceb-2faff7425307",
-      "domain": "aihot.news",
-      "points": 7,
-      "comments": 5,
-      "publishedAt": "2026-11-23T03:00:00.000Z",
-      "summary": "多源事件：公众号：蚂蚁百灵（Ling） / IT之家·人工智能 / X：Rohan Paul (@rohanpaul_ai) 等 5 家信源",
-      "source": "AIHOT",
-      "tags": [
-        "AIHOT",
-        "Hot"
-      ],
-      "hot": true,
-      "rank": 6,
-      "sourceCount": 5,
-      "signalCount": 7,
-      "participantCount": 12,
-      "storyUrl": "https://aihot.news/story/7a64c34c-2019-47e0-9ceb-2faff7425307",
-      "sourceNames": [
-        "公众号：蚂蚁百灵（Ling）",
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "X：蚂蚁百灵 (@AntLingAGI)",
-        "蚂蚁百灵：Developer Blog（网页）"
-      ],
-      "originalUrl": "https://developer.ant-ling.com/zh-CN/blogs/lingsante-3.1-air-vl",
-      "sourceName": "蚂蚁百灵：Developer Blog（网页）"
-    },
-    {
-      "id": "aihot-hzy9ajwl8139dnxk4sh56kjon",
-      "title": "蚂蚁开源560B医疗MoE模型LingSante-3.1-flash",
-      "url": "https://aihot.news/items/hzy9ajwl8139dnxk4sh56kjon",
-      "hnUrl": "https://aihot.news/story/5e931c88-3e7c-4f18-be7f-6c6902aa59b2",
-      "domain": "aihot.news",
-      "points": 5,
-      "comments": 5,
-      "publishedAt": "2026-11-23T03:00:00.000Z",
-      "summary": "多源事件：公众号：蚂蚁百灵（Ling） / X：Rohan Paul (@rohanpaul_ai) / X：蚂蚁百灵 (@AntLingAGI) 等 5 家信源",
-      "source": "AIHOT",
-      "tags": [
-        "AIHOT",
-        "Hot"
-      ],
-      "hot": true,
-      "rank": 7,
-      "sourceCount": 5,
-      "signalCount": 5,
-      "participantCount": 10,
-      "storyUrl": "https://aihot.news/story/5e931c88-3e7c-4f18-be7f-6c6902aa59b2",
-      "sourceNames": [
-        "公众号：蚂蚁百灵（Ling）",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "X：蚂蚁百灵 (@AntLingAGI)",
-        "蚂蚁 inclusionAI：HuggingFace 新模型",
-        "蚂蚁百灵：Developer Blog（网页）"
-      ],
-      "originalUrl": "https://developer.ant-ling.com/zh-CN/blogs/lingsante-3.1-flash",
-      "sourceName": "蚂蚁百灵：Developer Blog（网页）"
-    },
-    {
-      "id": "aihot-xywgx35ocbe6mzl2pnajw8ruu",
-      "title": "Anthropic 上市首日收涨 17%，次日回落",
-      "url": "https://aihot.news/items/xywgx35ocbe6mzl2pnajw8ruu",
-      "hnUrl": "https://aihot.news/story/82c796c0-3bf1-4c3a-8368-56913b4bf85d",
-      "domain": "aihot.news",
-      "points": 11,
-      "comments": 1,
-      "publishedAt": "2026-11-21T15:00:00.000Z",
-      "summary": "多源事件：The Verge：AI（RSS）",
-      "source": "AIHOT",
-      "tags": [
-        "AIHOT",
-        "Hot"
-      ],
-      "hot": true,
-      "rank": 8,
       "sourceCount": 1,
-      "signalCount": 11,
-      "participantCount": 12,
-      "storyUrl": "https://aihot.news/story/82c796c0-3bf1-4c3a-8368-56913b4bf85d",
+      "signalCount": 12,
+      "participantCount": 13,
+      "storyUrl": "https://aihot.news/story/840b7bfa-805e-41d3-b87e-0ba20fb08d69",
       "sourceNames": [
-        "The Verge：AI（RSS）"
+        "TechCrunch：AI（RSS）"
       ],
-      "originalUrl": "https://www.anthropic.com/news/s1-sec",
-      "sourceName": "Anthropic：Newsroom（网页）"
-    },
-    {
-      "id": "aihot-eg97pyuem4incr7vpqsklw36v",
-      "title": "亚马逊深入谈判收购Decart，估值约75亿美元",
-      "url": "https://aihot.news/items/eg97pyuem4incr7vpqsklw36v",
-      "hnUrl": "https://aihot.news/story/51379310-d375-40d8-88e1-a8112bca2c10",
-      "domain": "aihot.news",
-      "points": 7,
-      "comments": 2,
-      "publishedAt": "2026-11-23T03:35:46.710Z",
-      "summary": "多源事件：IT之家·人工智能 / X：Rohan Paul (@rohanpaul_ai)",
-      "source": "AIHOT",
-      "tags": [
-        "AIHOT",
-        "Hot"
-      ],
-      "hot": true,
-      "rank": 9,
-      "sourceCount": 2,
-      "signalCount": 7,
-      "participantCount": 9,
-      "storyUrl": "https://aihot.news/story/51379310-d375-40d8-88e1-a8112bca2c10",
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "originalUrl": "https://x.com/rohanpaul_ai/status/2124294348712092061",
+      "originalUrl": "https://x.com/rohanpaul_ai/status/2126428722907812197",
       "sourceName": "X：Rohan Paul (@rohanpaul_ai)"
     },
     {
-      "id": "aihot-mlq0765aqqnxa1s33hpvy5orh",
-      "title": "蚂蚁阿福App升级实时视频问诊与全家健康管理",
-      "url": "https://aihot.news/items/mlq0765aqqnxa1s33hpvy5orh",
-      "hnUrl": "https://aihot.news/story/f5daa3a4-bfe7-426d-b5a1-71276d708522",
+      "id": "aihot-w6dv8vr7x99b5oulj19g2u1le",
+      "title": "AWS推出AI原生办公套件Quick",
+      "url": "https://aihot.news/items/w6dv8vr7x99b5oulj19g2u1le",
+      "hnUrl": "https://aihot.news/story/5fd6c55d-2625-4c34-b193-0d3f9321e118",
       "domain": "aihot.news",
       "points": 5,
       "comments": 1,
-      "publishedAt": "2026-11-23T03:25:38.927Z",
+      "publishedAt": "2026-11-30T11:18:44.333Z",
       "summary": "多源事件：IT之家·人工智能",
       "source": "AIHOT",
       "tags": [
@@ -287,333 +129,459 @@
         "Hot"
       ],
       "hot": true,
-      "rank": 10,
+      "rank": 5,
       "sourceCount": 1,
       "signalCount": 5,
       "participantCount": 6,
-      "storyUrl": "https://aihot.news/story/f5daa3a4-bfe7-426d-b5a1-71276d708522",
+      "storyUrl": "https://aihot.news/story/5fd6c55d-2625-4c34-b193-0d3f9321e118",
       "sourceNames": [
         "IT之家·人工智能"
       ],
-      "originalUrl": "https://www.ithome.com/1/030/794.htm",
+      "originalUrl": "https://www.ithome.com/1/034/691.htm",
       "sourceName": "IT之家·人工智能"
     },
     {
-      "id": "hn-50542705",
-      "title": "AI is killing All About Berlin",
-      "url": "https://nicolasbouliane.com/blog/death-by-ai",
-      "hnUrl": "https://news.ycombinator.com/item?id=50542705",
-      "domain": "nicolasbouliane.com",
-      "points": 821,
-      "comments": 713,
-      "publishedAt": "2026-11-18T06:47:26.000Z",
-      "summary": "Oh, you're right! AI is killing a lot of stuff.",
+      "id": "aihot-ptrxu54qxekjq6xq4rvgjugm2",
+      "title": "腾讯发布 AI 语音助手 Chatterfly，四端上线",
+      "url": "https://aihot.news/items/ptrxu54qxekjq6xq4rvgjugm2",
+      "hnUrl": "https://aihot.news/story/36769627-e0d6-437a-b6d6-da1956416b5b",
+      "domain": "aihot.news",
+      "points": 5,
+      "comments": 2,
+      "publishedAt": "2026-11-30T03:59:23.000Z",
+      "summary": "多源事件：公众号：腾讯元宝 / IT之家·人工智能",
+      "source": "AIHOT",
+      "tags": [
+        "AIHOT",
+        "Hot"
+      ],
+      "hot": true,
+      "rank": 6,
+      "sourceCount": 2,
+      "signalCount": 5,
+      "participantCount": 7,
+      "storyUrl": "https://aihot.news/story/36769627-e0d6-437a-b6d6-da1956416b5b",
+      "sourceNames": [
+        "公众号：腾讯元宝",
+        "IT之家·人工智能"
+      ],
+      "originalUrl": "https://www.ithome.com/1/034/342.htm",
+      "sourceName": "IT之家·人工智能"
+    },
+    {
+      "id": "aihot-n5vkiegbrmyozh964yaxxiyq7",
+      "title": "数学家警告AI或威胁RSA加密",
+      "url": "https://aihot.news/items/n5vkiegbrmyozh964yaxxiyq7",
+      "hnUrl": "https://aihot.news/story/04ee4171-a508-4e8c-afaf-ce1cf5492560",
+      "domain": "aihot.news",
+      "points": 7,
+      "comments": 1,
+      "publishedAt": "2026-11-29T15:40:31.000Z",
+      "summary": "多源事件：The Decoder：AI News（RSS）",
+      "source": "AIHOT",
+      "tags": [
+        "AIHOT",
+        "Hot"
+      ],
+      "hot": true,
+      "rank": 7,
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
+      "storyUrl": "https://aihot.news/story/04ee4171-a508-4e8c-afaf-ce1cf5492560",
+      "sourceNames": [
+        "The Decoder：AI News（RSS）"
+      ],
+      "originalUrl": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "sourceName": "Hacker News：AI 热帖"
+    },
+    {
+      "id": "aihot-mabfpare1di2rj3dletdfb1mt",
+      "title": "阶跃星辰 Step 5 早期版本以 HungerG 现身 Qoder",
+      "url": "https://aihot.news/items/mabfpare1di2rj3dletdfb1mt",
+      "hnUrl": "https://aihot.news/story/3149d335-2d9b-4de3-a506-e8ee14bacdbf",
+      "domain": "aihot.news",
+      "points": 4,
+      "comments": 2,
+      "publishedAt": "2026-11-30T06:46:06.913Z",
+      "summary": "多源事件：IT之家·人工智能 / X：阶跃星辰 StepFun (@StepFun_ai)",
+      "source": "AIHOT",
+      "tags": [
+        "AIHOT",
+        "Hot"
+      ],
+      "hot": true,
+      "rank": 8,
+      "sourceCount": 2,
+      "signalCount": 4,
+      "participantCount": 6,
+      "storyUrl": "https://aihot.news/story/3149d335-2d9b-4de3-a506-e8ee14bacdbf",
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：阶跃星辰 StepFun (@StepFun_ai)"
+      ],
+      "originalUrl": "https://x.com/StepFun_ai/status/2127248892739948792",
+      "sourceName": "X：阶跃星辰 StepFun (@StepFun_ai)"
+    },
+    {
+      "id": "aihot-zpsmo86xrb9gwjcei9vludb35",
+      "title": "马斯克称谷歌有意扩大租用SpaceX算力",
+      "url": "https://aihot.news/items/zpsmo86xrb9gwjcei9vludb35",
+      "hnUrl": "https://aihot.news/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe",
+      "domain": "aihot.news",
+      "points": 8,
+      "comments": 1,
+      "publishedAt": "2026-11-28T16:45:13.000Z",
+      "summary": "多源事件：X：Rohan Paul (@rohanpaul_ai)",
+      "source": "AIHOT",
+      "tags": [
+        "AIHOT",
+        "Hot"
+      ],
+      "hot": true,
+      "rank": 9,
+      "sourceCount": 1,
+      "signalCount": 8,
+      "participantCount": 9,
+      "storyUrl": "https://aihot.news/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe",
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "originalUrl": "https://x.com/rohanpaul_ai/status/2126719071375003999",
+      "sourceName": "X：Rohan Paul (@rohanpaul_ai)"
+    },
+    {
+      "id": "aihot-lp0snt9lfrx5ju7mg3wma6hnw",
+      "title": "Google 发布 Gemini 4 Neon，付费 API 首日用量创纪录",
+      "url": "https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw",
+      "hnUrl": "https://aihot.news/story/74578987-a1ed-4ce0-96b8-658226459865",
+      "domain": "aihot.news",
+      "points": 4,
+      "comments": 2,
+      "publishedAt": "2026-11-29T07:23:45.397Z",
+      "summary": "多源事件：IT之家·人工智能 / X：Gemini (@GeminiApp)",
+      "source": "AIHOT",
+      "tags": [
+        "AIHOT",
+        "Hot"
+      ],
+      "hot": true,
+      "rank": 10,
+      "sourceCount": 2,
+      "signalCount": 4,
+      "participantCount": 6,
+      "storyUrl": "https://aihot.news/story/74578987-a1ed-4ce0-96b8-658226459865",
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Gemini (@GeminiApp)"
+      ],
+      "originalUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "sourceName": "Google DeepMind：Blog（RSS）"
+    },
+    {
+      "id": "hn-50660180",
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "hnUrl": "https://news.ycombinator.com/item?id=50660180",
+      "domain": "janlukas.blog",
+      "points": 1164,
+      "comments": 553,
+      "publishedAt": "2026-11-26T21:47:45.000Z",
+      "summary": "Also made it necessary. #hardforkeverything",
       "source": "Hacker News",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "hn-50540178",
-      "title": "Google's AI answers reducing search traffic by 40%",
-      "url": "https://revscope.co/blog/search-seo-geo-2026/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50540178",
-      "domain": "revscope.co",
-      "points": 713,
-      "comments": 565,
-      "publishedAt": "2026-11-18T00:17:58.000Z",
-      "summary": "Those poor websites^H^H^H^Hcontent sources",
+      "id": "hn-50663595",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50663595",
+      "domain": "construct22.com",
+      "points": 738,
+      "comments": 298,
+      "publishedAt": "2026-11-27T06:44:34.000Z",
+      "summary": "this is just too damn funny; thanks, made my day",
+      "source": "Hacker News",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn-50647673",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "hnUrl": "https://news.ycombinator.com/item?id=50647673",
+      "domain": "theverge.com",
+      "points": 692,
+      "comments": 552,
+      "publishedAt": "2026-11-25T21:18:02.000Z",
+      "summary": "I predict that a majority of U.S. newspapers will follow the NY Times lead. So will Adobe now publish a news photographers version of PhotoShop?",
+      "source": "Hacker News",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn-50653477",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50653477",
+      "domain": "techstackups.com",
+      "points": 427,
+      "comments": 339,
+      "publishedAt": "2026-11-26T09:44:23.000Z",
+      "summary": "a bunch of people are about to face the pain of losing their Google account",
       "source": "Hacker News",
       "tags": [
         "AI",
-        "Google"
+        "Google",
+        "Agent"
       ]
     },
     {
-      "id": "hn-50572503",
-      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-      "url": "https://architectlabs.com/blog/frostbite",
-      "hnUrl": "https://news.ycombinator.com/item?id=50572503",
-      "domain": "architectlabs.com",
-      "points": 682,
-      "comments": 364,
-      "publishedAt": "2026-11-20T10:01:41.000Z",
-      "summary": "My prediction: In the AI/AGI/ASI era, the 4 most valuable things will be: - Model - Compute (chips/energy) - Manufacturers - Materials You can already see it b…",
-      "source": "Hacker News",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "hn-50562262",
-      "title": "Fuck Your AI Safeguards",
-      "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50562262",
-      "domain": "ounapuu.ee",
-      "points": 617,
-      "comments": 250,
-      "publishedAt": "2026-11-19T16:30:18.000Z",
-      "summary": "i totally feel you, I get annoyed by this as well - even with daybreak (blue) you can do shit. I want to fix my environment but can't because of \"safeguards\" t…",
-      "source": "Hacker News",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "hn-50572348",
-      "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-      "url": "https://signal.org/blog/protecting-your-privacy/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50572348",
-      "domain": "signal.org",
-      "points": 581,
+      "id": "hn-50630309",
+      "title": "Tidal bans AI-generated music",
+      "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50630309",
+      "domain": "variety.com",
+      "points": 337,
       "comments": 348,
-      "publishedAt": "2026-11-20T09:42:16.000Z",
-      "summary": "I am not sure why signal doesn't allow crypto payment (like monero) for their account creation when not using a phone number. To register you either need a pho…",
+      "publishedAt": "2026-11-24T16:12:38.000Z",
+      "summary": "They need to update their AI policy: https://tidal.com/ai-policy > Tidal will accept AI-generated music Discussion on that (308 points, 6 months ago, 346 comme…",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Agent"
+        "AI"
       ]
     },
     {
-      "id": "hn-50574383",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "hnUrl": "https://news.ycombinator.com/item?id=50574383",
-      "domain": "theguardian.com",
-      "points": 530,
-      "comments": 924,
-      "publishedAt": "2026-11-20T13:29:59.000Z",
-      "summary": "It looks like a bad time to be an OpenAI late investor or employee... How did they miss IPOing first? SpaceX being first and Anthropic second wasn't on my bing…",
+      "id": "hn-50657307",
+      "title": "Tracking Diseases Cured by AI",
+      "url": "https://diseasescuredbyai.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50657307",
+      "domain": "diseasescuredbyai.com",
+      "points": 326,
+      "comments": 201,
+      "publishedAt": "2026-11-26T17:16:41.000Z",
+      "summary": "Apparently, the process a medicine must go through before approval is far more complex than in most other fields.",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Anthropic",
-        "Economics"
+        "AI"
       ]
     },
     {
-      "id": "hn-50603845",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "hnUrl": "https://news.ycombinator.com/item?id=50603845",
-      "domain": "gpupartner.com",
-      "points": 529,
-      "comments": 223,
-      "publishedAt": "2026-11-22T21:01:16.000Z",
-      "summary": "how much vram do you need before qwen stops feeling sluggish on a normal laptop",
+      "id": "hn-50673521",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "hnUrl": "https://news.ycombinator.com/item?id=50673521",
+      "domain": "drmahfouz.substack.com",
+      "points": 235,
+      "comments": 183,
+      "publishedAt": "2026-11-28T01:32:56.000Z",
+      "summary": "> Speaking to WRAL, Burgin said the emails should have disclosed that Mack was interacting with an AI assistant. Disagree, I don't care if I'm interacting with…",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Alibaba"
+        "AI"
       ]
     },
     {
-      "id": "hn-50547777",
-      "title": "AI agents ask better questions than KPMG accountants in audit trial",
-      "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50547777",
-      "domain": "europeanbusinessmagazine.com",
-      "points": 500,
-      "comments": 265,
-      "publishedAt": "2026-11-18T15:49:34.000Z",
-      "summary": "I suspect this says more about KPMG accountants than AI.",
+      "id": "hn-50638220",
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50638220",
+      "domain": "marginalia.nu",
+      "points": 228,
+      "comments": 84,
+      "publishedAt": "2026-11-25T03:47:42.000Z",
+      "summary": "I'm embarrassed to have forgotten about Marginalia recently. Is it still the web's best search engine within its domain?",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Agent"
+        "AI"
       ]
     },
     {
-      "id": "hn-50538303",
-      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-      "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50538303",
-      "domain": "complexdiscovery.com",
-      "points": 331,
-      "comments": 467,
-      "publishedAt": "2026-11-17T21:16:12.000Z",
-      "summary": "I've submitted the original paper ( https://fion.ac/jellyfish.pdf ), but others already have to little engagement, likely due to the paper's terrible title.",
+      "id": "hn-50669561",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "hnUrl": "https://news.ycombinator.com/item?id=50669561",
+      "domain": "thesoapbox.email",
+      "points": 222,
+      "comments": 256,
+      "publishedAt": "2026-11-27T17:45:31.000Z",
+      "summary": "I have been prepping for job interview and actually enjoyed hand coding leetcode answers. Your brain is a muscle.. use it?",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Agent"
+        "AI"
       ]
     },
     {
-      "id": "hn-50577901",
-      "title": "Google workers tell their employer not to punish schools that don't want AI",
-      "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50577901",
-      "domain": "motherjones.com",
-      "points": 284,
-      "comments": 229,
-      "publishedAt": "2026-11-20T16:59:27.000Z",
-      "summary": "I did a little research on this and it reminded me that even though Google generally stays out of the news (for bad things at least) they are still a giant cor…",
+      "id": "hn-50635246",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "hnUrl": "https://news.ycombinator.com/item?id=50635246",
+      "domain": "governor.ny.gov",
+      "points": 182,
+      "comments": 139,
+      "publishedAt": "2026-11-24T21:49:50.000Z",
+      "summary": "That's a good start. Now include any device that transmits pictures, videos, voice or voice transcripts anywhere. Televisions, toys, appliances, automobiles, t…",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Google"
+        "AI"
       ]
     }
   ],
   "hnItems": [
     {
-      "id": "hn-50542705",
-      "title": "AI is killing All About Berlin",
-      "url": "https://nicolasbouliane.com/blog/death-by-ai",
-      "hnUrl": "https://news.ycombinator.com/item?id=50542705",
-      "domain": "nicolasbouliane.com",
-      "points": 821,
-      "comments": 713,
-      "publishedAt": "2026-11-18T06:47:26.000Z",
-      "summary": "Oh, you're right! AI is killing a lot of stuff.",
+      "id": "hn-50660180",
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "hnUrl": "https://news.ycombinator.com/item?id=50660180",
+      "domain": "janlukas.blog",
+      "points": 1164,
+      "comments": 553,
+      "publishedAt": "2026-11-26T21:47:45.000Z",
+      "summary": "Also made it necessary. #hardforkeverything",
       "source": "Hacker News",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "hn-50540178",
-      "title": "Google's AI answers reducing search traffic by 40%",
-      "url": "https://revscope.co/blog/search-seo-geo-2026/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50540178",
-      "domain": "revscope.co",
-      "points": 713,
-      "comments": 565,
-      "publishedAt": "2026-11-18T00:17:58.000Z",
-      "summary": "Those poor websites^H^H^H^Hcontent sources",
+      "id": "hn-50663595",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50663595",
+      "domain": "construct22.com",
+      "points": 738,
+      "comments": 298,
+      "publishedAt": "2026-11-27T06:44:34.000Z",
+      "summary": "this is just too damn funny; thanks, made my day",
+      "source": "Hacker News",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn-50647673",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "hnUrl": "https://news.ycombinator.com/item?id=50647673",
+      "domain": "theverge.com",
+      "points": 692,
+      "comments": 552,
+      "publishedAt": "2026-11-25T21:18:02.000Z",
+      "summary": "I predict that a majority of U.S. newspapers will follow the NY Times lead. So will Adobe now publish a news photographers version of PhotoShop?",
+      "source": "Hacker News",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "hn-50653477",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50653477",
+      "domain": "techstackups.com",
+      "points": 427,
+      "comments": 339,
+      "publishedAt": "2026-11-26T09:44:23.000Z",
+      "summary": "a bunch of people are about to face the pain of losing their Google account",
       "source": "Hacker News",
       "tags": [
         "AI",
-        "Google"
+        "Google",
+        "Agent"
       ]
     },
     {
-      "id": "hn-50572503",
-      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-      "url": "https://architectlabs.com/blog/frostbite",
-      "hnUrl": "https://news.ycombinator.com/item?id=50572503",
-      "domain": "architectlabs.com",
-      "points": 682,
-      "comments": 364,
-      "publishedAt": "2026-11-20T10:01:41.000Z",
-      "summary": "My prediction: In the AI/AGI/ASI era, the 4 most valuable things will be: - Model - Compute (chips/energy) - Manufacturers - Materials You can already see it b…",
-      "source": "Hacker News",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "hn-50562262",
-      "title": "Fuck Your AI Safeguards",
-      "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50562262",
-      "domain": "ounapuu.ee",
-      "points": 617,
-      "comments": 250,
-      "publishedAt": "2026-11-19T16:30:18.000Z",
-      "summary": "i totally feel you, I get annoyed by this as well - even with daybreak (blue) you can do shit. I want to fix my environment but can't because of \"safeguards\" t…",
-      "source": "Hacker News",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "hn-50572348",
-      "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-      "url": "https://signal.org/blog/protecting-your-privacy/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50572348",
-      "domain": "signal.org",
-      "points": 581,
+      "id": "hn-50630309",
+      "title": "Tidal bans AI-generated music",
+      "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50630309",
+      "domain": "variety.com",
+      "points": 337,
       "comments": 348,
-      "publishedAt": "2026-11-20T09:42:16.000Z",
-      "summary": "I am not sure why signal doesn't allow crypto payment (like monero) for their account creation when not using a phone number. To register you either need a pho…",
+      "publishedAt": "2026-11-24T16:12:38.000Z",
+      "summary": "They need to update their AI policy: https://tidal.com/ai-policy > Tidal will accept AI-generated music Discussion on that (308 points, 6 months ago, 346 comme…",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Agent"
+        "AI"
       ]
     },
     {
-      "id": "hn-50574383",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "hnUrl": "https://news.ycombinator.com/item?id=50574383",
-      "domain": "theguardian.com",
-      "points": 530,
-      "comments": 924,
-      "publishedAt": "2026-11-20T13:29:59.000Z",
-      "summary": "It looks like a bad time to be an OpenAI late investor or employee... How did they miss IPOing first? SpaceX being first and Anthropic second wasn't on my bing…",
+      "id": "hn-50657307",
+      "title": "Tracking Diseases Cured by AI",
+      "url": "https://diseasescuredbyai.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50657307",
+      "domain": "diseasescuredbyai.com",
+      "points": 326,
+      "comments": 201,
+      "publishedAt": "2026-11-26T17:16:41.000Z",
+      "summary": "Apparently, the process a medicine must go through before approval is far more complex than in most other fields.",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Anthropic",
-        "Economics"
+        "AI"
       ]
     },
     {
-      "id": "hn-50603845",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "hnUrl": "https://news.ycombinator.com/item?id=50603845",
-      "domain": "gpupartner.com",
-      "points": 529,
-      "comments": 223,
-      "publishedAt": "2026-11-22T21:01:16.000Z",
-      "summary": "how much vram do you need before qwen stops feeling sluggish on a normal laptop",
+      "id": "hn-50673521",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "hnUrl": "https://news.ycombinator.com/item?id=50673521",
+      "domain": "drmahfouz.substack.com",
+      "points": 235,
+      "comments": 183,
+      "publishedAt": "2026-11-28T01:32:56.000Z",
+      "summary": "> Speaking to WRAL, Burgin said the emails should have disclosed that Mack was interacting with an AI assistant. Disagree, I don't care if I'm interacting with…",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Alibaba"
+        "AI"
       ]
     },
     {
-      "id": "hn-50547777",
-      "title": "AI agents ask better questions than KPMG accountants in audit trial",
-      "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50547777",
-      "domain": "europeanbusinessmagazine.com",
-      "points": 500,
-      "comments": 265,
-      "publishedAt": "2026-11-18T15:49:34.000Z",
-      "summary": "I suspect this says more about KPMG accountants than AI.",
+      "id": "hn-50638220",
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50638220",
+      "domain": "marginalia.nu",
+      "points": 228,
+      "comments": 84,
+      "publishedAt": "2026-11-25T03:47:42.000Z",
+      "summary": "I'm embarrassed to have forgotten about Marginalia recently. Is it still the web's best search engine within its domain?",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Agent"
+        "AI"
       ]
     },
     {
-      "id": "hn-50538303",
-      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-      "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50538303",
-      "domain": "complexdiscovery.com",
-      "points": 331,
-      "comments": 467,
-      "publishedAt": "2026-11-17T21:16:12.000Z",
-      "summary": "I've submitted the original paper ( https://fion.ac/jellyfish.pdf ), but others already have to little engagement, likely due to the paper's terrible title.",
+      "id": "hn-50669561",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "hnUrl": "https://news.ycombinator.com/item?id=50669561",
+      "domain": "thesoapbox.email",
+      "points": 222,
+      "comments": 256,
+      "publishedAt": "2026-11-27T17:45:31.000Z",
+      "summary": "I have been prepping for job interview and actually enjoyed hand coding leetcode answers. Your brain is a muscle.. use it?",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Agent"
+        "AI"
       ]
     },
     {
-      "id": "hn-50577901",
-      "title": "Google workers tell their employer not to punish schools that don't want AI",
-      "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50577901",
-      "domain": "motherjones.com",
-      "points": 284,
-      "comments": 229,
-      "publishedAt": "2026-11-20T16:59:27.000Z",
-      "summary": "I did a little research on this and it reminded me that even though Google generally stays out of the news (for bad things at least) they are still a giant cor…",
+      "id": "hn-50635246",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "hnUrl": "https://news.ycombinator.com/item?id=50635246",
+      "domain": "governor.ny.gov",
+      "points": 182,
+      "comments": 139,
+      "publishedAt": "2026-11-24T21:49:50.000Z",
+      "summary": "That's a good start. Now include any device that transmits pictures, videos, voice or voice transcripts anywhere. Televisions, toys, appliances, automobiles, t…",
       "source": "Hacker News",
       "tags": [
-        "AI",
-        "Google"
+        "AI"
       ]
     }
   ],
