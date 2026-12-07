@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:53:37.585Z",
+  "generatedAt": "2026-12-07T11:45:50.720Z",
   "source": "openrouter",
-  "count": 472,
+  "count": 464,
   "models": [
     {
       "id": "aion-labs/aion-2.0",
@@ -205,6 +205,40 @@
       "benchmarks": null
     },
     {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "org": "Amazon",
+      "releaseDate": "2026-12-01",
+      "contextWindow": 1048576,
+      "maxOutput": 131072,
+      "modalities": [
+        "text"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling"
+      ],
+      "openWeights": true,
+      "license": null,
+      "pricing": {
+        "input": 1,
+        "output": 3,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/amazon/ergo-1.0",
+        "hf": "https://huggingface.co/Amazon-FMR/Ergo"
+      },
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "amazon/nova-2-lite-v1",
       "name": "Amazon: Nova 2 Lite",
       "org": "Amazon",
@@ -225,8 +259,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 0.3,
-        "output": 2.5,
+        "input": 0.33,
+        "output": 2.75,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -370,38 +404,6 @@
         "hf": null
       },
       "description": "Amazon Nova Pro 1.0 is a capable multimodal model from Amazon focused on providing a combination of accuracy, speed, an…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "anthracite-org/magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "org": "Anthracite Org",
-      "releaseDate": "2024-10-22",
-      "contextWindow": 32768,
-      "maxOutput": 4096,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 2.5,
-        "output": 5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/anthracite-org/magnum-v4-72b",
-        "hf": "https://huggingface.co/anthracite-org/magnum-v4-72b"
-      },
-      "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://…",
       "sourceIds": [
         "openrouter"
       ],
@@ -762,6 +764,114 @@
         "hf": null
       },
       "description": "Claude Haiku 5.5 is Anthropic's small, fast model for high-volume, cost-sensitive work such as summarization, subagents…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "org": "Anthropic",
+      "releaseDate": "2026-10-29",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 10,
+        "output": 50,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/anthropic/claude-mythos-5",
+        "hf": null
+      },
+      "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verific…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "org": "Anthropic",
+      "releaseDate": "2026-10-29",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 10,
+        "output": 50,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+        "hf": null
+      },
+      "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its ver…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "org": "Anthropic",
+      "releaseDate": "2026-11-09",
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 8,
+        "output": 40,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/anthropic/claude-mythos-5.2",
+        "hf": null
+      },
+      "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its ver…",
       "sourceIds": [
         "openrouter"
       ],
@@ -1307,42 +1417,6 @@
       "benchmarks": null
     },
     {
-      "id": "anthropic/claude-sonnet-4.5:batch",
-      "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-      "org": "Anthropic",
-      "releaseDate": "2025-09-29",
-      "contextWindow": 1000000,
-      "maxOutput": 64000,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "tool-calling",
-        "vision"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 1.5,
-        "output": 7.5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/anthropic/claude-sonnet-4.5:batch",
-        "hf": null
-      },
-      "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflo…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
       "id": "anthropic/claude-sonnet-4.6",
       "name": "Anthropic: Claude Sonnet 4.6",
       "org": "Anthropic",
@@ -1559,8 +1633,8 @@
       "benchmarks": null
     },
     {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "org": "Baidu",
       "releaseDate": "2026-11-10",
       "contextWindow": 1024000,
@@ -1576,14 +1650,14 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0,
-        "output": 0,
+        "input": 0.28,
+        "output": 1.13,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
       "links": {
         "official": null,
-        "api": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+        "api": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
         "hf": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
       },
       "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding,…",
@@ -1980,7 +2054,7 @@
       "org": "DeepSeek",
       "releaseDate": "2024-12-26",
       "contextWindow": 163840,
-      "maxOutput": 16000,
+      "maxOutput": 16384,
       "modalities": [
         "text"
       ],
@@ -1991,8 +2065,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.2574,
-        "output": 1.0287,
+        "input": 0.32,
+        "output": 0.89,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -2080,7 +2154,7 @@
       "org": "DeepSeek",
       "releaseDate": "2025-05-28",
       "contextWindow": 163840,
-      "maxOutput": 147456,
+      "maxOutput": 32768,
       "modalities": [
         "text"
       ],
@@ -2093,7 +2167,7 @@
       "license": null,
       "pricing": {
         "input": 0.5,
-        "output": 2.18,
+        "output": 2.15,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -2148,7 +2222,7 @@
       "org": "DeepSeek",
       "releaseDate": "2025-12-01",
       "contextWindow": 163840,
-      "maxOutput": 147456,
+      "maxOutput": 65536,
       "modalities": [
         "text"
       ],
@@ -2160,8 +2234,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.26,
-        "output": 0.38,
+        "input": 0.28,
+        "output": 0.42,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -2250,7 +2324,7 @@
       "org": "DeepSeek",
       "releaseDate": "2026-07-31",
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 384000,
       "modalities": [
         "text"
       ],
@@ -2262,8 +2336,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.0456,
-        "output": 0.27,
+        "input": 0.06,
+        "output": 0.18,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -2366,7 +2440,7 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.888188,
+        "input": 0.89,
         "output": 1.5069,
         "currency": "USD",
         "unit": "per_1m_tokens"
@@ -2400,8 +2474,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.0999,
-        "output": 5,
+        "input": 0.3,
+        "output": 4.4,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -2436,8 +2510,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.051,
-        "output": 0.567,
+        "input": 0.0503,
+        "output": 0.48,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -2458,7 +2532,7 @@
       "org": "DeepSeek",
       "releaseDate": "2026-10-17",
       "contextWindow": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 384000,
       "modalities": [
         "text",
         "image"
@@ -2472,8 +2546,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.02,
+        "output": 0.2,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -2516,6 +2590,42 @@
       "links": {
         "official": null,
         "api": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch",
+        "hf": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      },
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepsee…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "org": "DeepSeek",
+      "releaseDate": "2026-10-17",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "vision"
+      ],
+      "openWeights": true,
+      "license": null,
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
         "hf": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepsee…",
@@ -2635,46 +2745,6 @@
       "benchmarks": null
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "org": "Google",
-      "releaseDate": "2025-06-17",
-      "contextWindow": 1048576,
-      "maxOutput": 65535,
-      "modalities": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "capabilities": [
-        "audio",
-        "reasoning",
-        "structured-output",
-        "tool-calling",
-        "video",
-        "vision"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/google/gemini-2.5-flash",
-        "hf": null
-      },
-      "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, ma…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
       "org": "Google",
@@ -2743,46 +2813,6 @@
         "hf": null
       },
       "description": "Gemini 2.5 Flash-Lite is a lightweight reasoning model in the Gemini 2.5 family, optimized for ultra-low latency and co…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "org": "Google",
-      "releaseDate": "2025-06-17",
-      "contextWindow": 1048576,
-      "maxOutput": 65536,
-      "modalities": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "capabilities": [
-        "audio",
-        "reasoning",
-        "structured-output",
-        "tool-calling",
-        "video",
-        "vision"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 1.25,
-        "output": 10,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/google/gemini-2.5-pro",
-        "hf": null
-      },
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientif…",
       "sourceIds": [
         "openrouter"
       ],
@@ -3746,8 +3776,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -3786,8 +3816,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 1,
-        "output": 5,
+        "input": 2,
+        "output": 10,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -3826,8 +3856,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -3866,8 +3896,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 1,
-        "output": 5,
+        "input": 2,
+        "output": 10,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -4258,7 +4288,7 @@
       "org": "Google",
       "releaseDate": "2025-03-13",
       "contextWindow": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "modalities": [
         "text",
         "image"
@@ -4270,8 +4300,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.04,
-        "output": 0.05,
+        "input": 0.05,
+        "output": 0.1,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -4515,8 +4545,8 @@
       "name": "MythoMax 13B",
       "org": "Gryphe",
       "releaseDate": "2023-07-02",
-      "contextWindow": 8192,
-      "maxOutput": 7372,
+      "contextWindow": 4096,
+      "maxOutput": 3686,
       "modalities": [
         "text"
       ],
@@ -4526,8 +4556,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.3,
-        "output": 0.5,
+        "input": 0.08,
+        "output": 0.11,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -4666,8 +4696,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.075,
-        "output": 0.225,
+        "input": 0.3,
+        "output": 0.9,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -4683,36 +4713,35 @@
       "benchmarks": null
     },
     {
-      "id": "inclusionai/ling-3.2-flash",
-      "name": "inclusionAI: Ling 3.2 Flash",
+      "id": "inclusionai/ling-3.2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
       "org": "inclusionAI",
-      "releaseDate": "2026-11-13",
-      "contextWindow": 1048576,
-      "maxOutput": 262144,
+      "releaseDate": "2026-11-25",
+      "contextWindow": 262144,
+      "maxOutput": 32768,
       "modalities": [
         "text",
         "image"
       ],
       "capabilities": [
         "reasoning",
-        "structured-output",
         "tool-calling",
         "vision"
       ],
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.3,
-        "output": 0.9,
+        "input": 0.5,
+        "output": 1,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
       "links": {
         "official": null,
-        "api": "https://openrouter.ai/inclusionai/ling-3.2-flash",
-        "hf": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+        "api": "https://openrouter.ai/inclusionai/ling-3.2-air",
+        "hf": "https://huggingface.co/inclusionAI/Ling-3.2-air"
       },
-      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context…",
+      "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency w…",
       "sourceIds": [
         "openrouter"
       ],
@@ -4738,8 +4767,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.06,
-        "output": 0.18,
+        "input": 0.12,
+        "output": 0.36,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -4949,38 +4978,6 @@
         "hf": "https://huggingface.co/LiquidAI/LFM3-1.7B"
       },
       "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured ou…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "mancer/weaver",
-      "name": "Mancer: Weaver (alpha)",
-      "org": "Mancer",
-      "releaseDate": "2023-08-02",
-      "contextWindow": 8000,
-      "maxOutput": 6000,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 0.3,
-        "output": 0.5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/mancer/weaver",
-        "hf": null
-      },
-      "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in…",
       "sourceIds": [
         "openrouter"
       ],
@@ -5225,7 +5222,7 @@
       "org": "Meta",
       "releaseDate": "2026-11-09",
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 524288,
       "modalities": [
         "text",
         "image",
@@ -5815,6 +5812,44 @@
       "benchmarks": null
     },
     {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "org": "MiniMax",
+      "releaseDate": "2026-12-03",
+      "contextWindow": 1000000,
+      "maxOutput": 524288,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 0.8,
+        "output": 3.1,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/minimax/minimax-m4",
+        "hf": null
+      },
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters.…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "mistralai/codestral-2508",
       "name": "Mistral: Codestral 2508",
       "org": "Mistral",
@@ -5875,39 +5910,6 @@
         "hf": null
       },
       "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "org": "Mistral",
-      "releaseDate": "2025-12-09",
-      "contextWindow": 262144,
-      "maxOutput": 209715,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.4,
-        "output": 2,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/mistralai/devstral-2512",
-        "hf": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512"
-      },
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter…",
       "sourceIds": [
         "openrouter"
       ],
@@ -6048,72 +6050,6 @@
         "hf": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512"
       },
       "description": "A balanced model in the Ministral 3 family, Ministral 3 8B is a powerful, efficient tiny language model with vision cap…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "org": "Mistral AI",
-      "releaseDate": "2024-02-26",
-      "contextWindow": 128000,
-      "maxOutput": 102400,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 2,
-        "output": 6,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/mistralai/mistral-large",
-        "hf": null
-      },
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-availab…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "org": "Mistral AI",
-      "releaseDate": "2024-11-19",
-      "contextWindow": 131072,
-      "maxOutput": 104857,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 2,
-        "output": 6,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/mistralai/mistral-large-2407",
-        "hf": "https://huggingface.co/mistralai/Mistral-Large-Instruct-2407"
-      },
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available…",
       "sourceIds": [
         "openrouter"
       ],
@@ -6331,39 +6267,6 @@
       "benchmarks": null
     },
     {
-      "id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "org": "Mistral",
-      "releaseDate": "2025-02-17",
-      "contextWindow": 32768,
-      "maxOutput": 26214,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 0.2,
-        "output": 0.6,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/mistralai/mistral-saba",
-        "hf": null
-      },
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering acc…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "org": "Mistral",
@@ -6538,39 +6441,6 @@
       "benchmarks": null
     },
     {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "org": "Mistral",
-      "releaseDate": "2024-04-17",
-      "contextWindow": 65536,
-      "maxOutput": 52428,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 2,
-        "output": 6,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/mistralai/mixtral-8x22b-instruct",
-        "hf": "https://huggingface.co/mistralai/Mixtral-8x22B-Instruct-v0.1"
-      },
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
       "id": "mistralai/pixtral-large-2502",
       "name": "Mistral: Pixtral Large 2502",
       "org": "Mistral",
@@ -6639,113 +6509,12 @@
       "benchmarks": null
     },
     {
-      "id": "moondream/moondream3-preview",
-      "name": "Moondream: Moondream 3 Preview",
-      "org": "Moondream",
-      "releaseDate": "2026-10-15",
-      "contextWindow": 32000,
-      "maxOutput": 4096,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "vision"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/moondream/moondream3-preview",
-        "hf": "https://huggingface.co/moondream/moondream3-preview"
-      },
-      "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-expert…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "name": "Moondream: Moondream 3.1",
-      "org": "Moondream",
-      "releaseDate": "2026-10-15",
-      "contextWindow": 32000,
-      "maxOutput": 4096,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "vision"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.3,
-        "output": 2.5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/moondream/moondream3.1-9b-a2b",
-        "hf": "https://huggingface.co/moondream/moondream3.1-9B-A2B"
-      },
-      "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "moonshotai/kimi-k2-0905",
-      "name": "MoonshotAI: Kimi K2 0905",
-      "org": "MoonshotAI",
-      "releaseDate": "2025-09-04",
-      "contextWindow": 262144,
-      "maxOutput": 98304,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.6,
-        "output": 2.5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/moonshotai/kimi-k2-0905",
-        "hf": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905"
-      },
-      "description": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "org": "MoonshotAI",
       "releaseDate": "2026-01-27",
       "contextWindow": 262144,
-      "maxOutput": 131072,
+      "maxOutput": 235929,
       "modalities": [
         "text",
         "image"
@@ -6759,8 +6528,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.6,
-        "output": 3,
+        "input": 0.5,
+        "output": 2.5,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -6795,8 +6564,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.65,
-        "output": 3.41,
+        "input": 0.95,
+        "output": 4,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -6831,8 +6600,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.6,
-        "output": 3,
+        "input": 0.63,
+        "output": 3.5,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -6870,7 +6639,7 @@
       "license": null,
       "pricing": {
         "input": 0.192,
-        "output": 16,
+        "output": 15.9,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -6908,7 +6677,7 @@
       "license": null,
       "pricing": {
         "input": 0.253,
-        "output": 8.8,
+        "output": 8.1,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -7160,113 +6929,6 @@
       "benchmarks": null
     },
     {
-      "id": "nex-agi/nex-n2.5-mini",
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "org": "Nex AGI",
-      "releaseDate": "2026-09-08",
-      "contextWindow": 262144,
-      "maxOutput": 235929,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "vision"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.025,
-        "output": 0.1,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/nex-agi/nex-n2.5-mini",
-        "hf": "https://huggingface.co/nex-agi/Nex-N2.5-mini"
-      },
-      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding w…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro",
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "org": "Nex AGI",
-      "releaseDate": "2026-09-08",
-      "contextWindow": 262144,
-      "maxOutput": 235929,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "tool-calling",
-        "vision"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.075,
-        "output": 0.25,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/nex-agi/nex-n2.5-pro",
-        "hf": "https://huggingface.co/nex-agi/Nex-N2.5-Pro"
-      },
-      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding w…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "nex-agi/nex-n2.6",
-      "name": "Nex AGI: Nex-N2.6",
-      "org": "Nex AGI",
-      "releaseDate": "2026-11-10",
-      "contextWindow": 262144,
-      "maxOutput": 235929,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "tool-calling",
-        "vision"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.12,
-        "output": 0.4,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/nex-agi/nex-n2.6",
-        "hf": "https://huggingface.co/nex-agi/Nex-N2.6"
-      },
-      "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16)…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
       "id": "nousresearch/hermes-4-405b",
       "name": "Nous: Hermes 4 405B",
       "org": "Nous",
@@ -7478,8 +7140,8 @@
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "org": "NVIDIA",
       "releaseDate": "2026-08-11",
-      "contextWindow": 1048576,
-      "maxOutput": 235929,
+      "contextWindow": 262144,
+      "maxOutput": 32768,
       "modalities": [
         "text"
       ],
@@ -7491,8 +7153,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.07,
-        "output": 0.2,
+        "input": 0.06,
+        "output": 0.16,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -7546,7 +7208,7 @@
       "org": "NVIDIA",
       "releaseDate": "2026-10-15",
       "contextWindow": 1048576,
-      "maxOutput": 131072,
+      "maxOutput": 943718,
       "modalities": [
         "text",
         "image",
@@ -7563,7 +7225,7 @@
       "license": null,
       "pricing": {
         "input": 0.15,
-        "output": 0.45,
+        "output": 0.47,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -7636,140 +7298,6 @@
         "hf": null
       },
       "description": "Switchyard is an open-source model routing system that switches between multiple models to optimize the cost of request…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "org": "OpenAI",
-      "releaseDate": "2024-01-25",
-      "contextWindow": 4095,
-      "maxOutput": 3685,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 1,
-        "output": 2,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/gpt-3.5-turbo-0613",
-        "hf": null
-      },
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "org": "OpenAI",
-      "releaseDate": "2023-08-28",
-      "contextWindow": 16385,
-      "maxOutput": 4096,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 3,
-        "output": 4,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/gpt-3.5-turbo-16k",
-        "hf": null
-      },
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "org": "OpenAI",
-      "releaseDate": "2023-05-28",
-      "contextWindow": 8191,
-      "maxOutput": 4096,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 30,
-        "output": 60,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/gpt-4",
-        "hf": null
-      },
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with gr…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-4-turbo:batch",
-      "name": "OpenAI: GPT-4 Turbo (batch)",
-      "org": "OpenAI",
-      "releaseDate": "2024-04-09",
-      "contextWindow": 128000,
-      "maxOutput": 4096,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling",
-        "vision"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 5,
-        "output": 15,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/gpt-4-turbo:batch",
-        "hf": null
-      },
-      "description": "The latest GPT-4 Turbo model with vision capabilities. Vision requests can now use JSON mode and function calling. Trai…",
       "sourceIds": [
         "openrouter"
       ],
@@ -7907,41 +7435,6 @@
       "links": {
         "official": null,
         "api": "https://openrouter.ai/openai/gpt-4.1-nano",
-        "hf": null
-      },
-      "description": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers ex…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-4.1-nano:batch",
-      "name": "OpenAI: GPT-4.1 Nano (batch)",
-      "org": "OpenAI",
-      "releaseDate": "2025-04-14",
-      "contextWindow": 1047576,
-      "maxOutput": 32768,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "structured-output",
-        "tool-calling",
-        "vision"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.2,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/gpt-4.1-nano:batch",
         "hf": null
       },
       "description": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers ex…",
@@ -8331,41 +7824,6 @@
         "hf": null
       },
       "description": "[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI's GPT-5 model with state-of-the-art image generation…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "org": "OpenAI",
-      "releaseDate": "2025-10-16",
-      "contextWindow": 400000,
-      "maxOutput": 128000,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "vision"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 2.5,
-        "output": 2,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/gpt-5-image-mini",
-        "hf": null
-      },
-      "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai…",
       "sourceIds": [
         "openrouter"
       ],
@@ -9486,6 +8944,42 @@
       "benchmarks": null
     },
     {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "org": "OpenAI",
+      "releaseDate": "2026-10-29",
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 12.5,
+        "output": 75,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/openai/gpt-5.6-cyber",
+        "hf": null
+      },
+      "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerabilit…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "openai/gpt-5.6-luna",
       "name": "OpenAI: GPT-5.6 Luna",
       "org": "OpenAI",
@@ -9649,8 +9143,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 4,
-        "output": 20,
+        "input": 5,
+        "output": 30,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -9685,8 +9179,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 4,
-        "output": 20,
+        "input": 5,
+        "output": 30,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -9721,8 +9215,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 2,
-        "output": 10,
+        "input": 2.5,
+        "output": 15,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -9757,8 +9251,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 2,
-        "output": 10,
+        "input": 2.5,
+        "output": 15,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -11084,8 +10578,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.05,
-        "output": 0.25,
+        "input": 0.09,
+        "output": 0.36,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -11140,7 +10634,7 @@
       "org": "OpenAI",
       "releaseDate": "2025-08-05",
       "contextWindow": 131072,
-      "maxOutput": 65536,
+      "maxOutput": 117964,
       "modalities": [
         "text"
       ],
@@ -11152,8 +10646,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.075,
-        "output": 0.3,
+        "input": 0.03,
+        "output": 0.13,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -11220,8 +10714,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.075,
-        "output": 0.3,
+        "input": 0.17,
+        "output": 0.36,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -11267,40 +10761,6 @@
         "hf": null
       },
       "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual re…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/o3-mini:batch",
-      "name": "OpenAI: o3 Mini (batch)",
-      "org": "OpenAI",
-      "releaseDate": "2025-01-31",
-      "contextWindow": 200000,
-      "maxOutput": 100000,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 0.55,
-        "output": 2.2,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/o3-mini:batch",
-        "hf": null
-      },
-      "description": "OpenAI o3-mini is a cost-efficient language model optimized for STEM reasoning tasks, particularly excelling in science…",
       "sourceIds": [
         "openrouter"
       ],
@@ -11373,42 +10833,6 @@
         "hf": null
       },
       "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual re…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "openai/o4-mini:batch",
-      "name": "OpenAI: o4 Mini (batch)",
-      "org": "OpenAI",
-      "releaseDate": "2025-04-16",
-      "contextWindow": 200000,
-      "maxOutput": 100000,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "tool-calling",
-        "vision"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 0.55,
-        "output": 2.2,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/openai/o4-mini:batch",
-        "hf": null
-      },
-      "description": "OpenAI o4-mini is a compact reasoning model in the o-series, optimized for fast, cost-efficient performance while retai…",
       "sourceIds": [
         "openrouter"
       ],
@@ -12766,8 +12190,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.082,
-        "output": 0.121,
+        "input": 0.085,
+        "output": 0.125,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -12902,7 +12326,7 @@
       "org": "Qwen",
       "releaseDate": "2026-04-27",
       "contextWindow": 262144,
-      "maxOutput": 81920,
+      "maxOutput": 65536,
       "modalities": [
         "text",
         "image",
@@ -12918,8 +12342,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.32,
-        "output": 3.2,
+        "input": 0.25,
+        "output": 2,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -12940,7 +12364,7 @@
       "org": "Qwen",
       "releaseDate": "2026-04-27",
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 65536,
       "modalities": [
         "text",
         "image",
@@ -12956,8 +12380,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.1,
-        "output": 0.89,
+        "input": 0.12,
+        "output": 0.9,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -13495,6 +12919,44 @@
       "benchmarks": null
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "org": "Qwen",
+      "releaseDate": "2026-12-04",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": true,
+      "license": null,
+      "pricing": {
+        "input": 0.06,
+        "output": 0.36,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "hf": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "qwen/qwen4-max",
       "name": "Qwen: Qwen4 Max",
       "org": "Qwen",
@@ -13569,10 +13031,10 @@
       "benchmarks": null
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "org": "Recursive",
-      "releaseDate": "2026-10-21",
+      "releaseDate": "2026-12-02",
       "contextWindow": 262144,
       "maxOutput": 235929,
       "modalities": [
@@ -13593,10 +13055,10 @@
       },
       "links": {
         "official": null,
-        "api": "https://openrouter.ai/recursive/flint-v1.0:free",
-        "hf": "https://huggingface.co/RecursiveSI/flint"
+        "api": "https://openrouter.ai/recursive/flint-v1.1:free",
+        "hf": "https://huggingface.co/RecursiveSI/flint-v1.1"
       },
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, bu…",
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B tot…",
       "sourceIds": [
         "openrouter"
       ],
@@ -13774,21 +13236,20 @@
       "name": "Ricursive: Ripple 65B Preview",
       "org": "Ricursive",
       "releaseDate": "2026-11-04",
-      "contextWindow": 1048576,
-      "maxOutput": 131072,
+      "contextWindow": 131072,
+      "maxOutput": 117964,
       "modalities": [
         "text"
       ],
       "capabilities": [
         "reasoning",
-        "structured-output",
-        "tool-calling"
+        "structured-output"
       ],
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.1,
-        "output": 0.3,
+        "input": 0.2,
+        "output": 0.6,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -13931,8 +13392,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 0.95,
-        "output": 4,
+        "input": 1.9,
+        "output": 6,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -13974,38 +13435,6 @@
         "hf": "https://huggingface.co/Sao10K/L3-8B-Lunaris-v1"
       },
       "description": "Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3. It's a strategic merge of multiple models,…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "org": "Sao10K",
-      "releaseDate": "2024-08-28",
-      "contextWindow": 131072,
-      "maxOutput": 16384,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.85,
-        "output": 0.85,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/sao10k/l3.1-euryale-70b",
-        "hf": "https://huggingface.co/Sao10K/L3.1-70B-Euryale-v2.2"
-      },
-      "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the succes…",
       "sourceIds": [
         "openrouter"
       ],
@@ -14078,6 +13507,78 @@
       "benchmarks": null
     },
     {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "org": "ScaleDown",
+      "releaseDate": "2026-12-01",
+      "contextWindow": 1000000,
+      "maxOutput": 900000,
+      "modalities": [
+        "text"
+      ],
+      "capabilities": [
+        "tool-calling"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 0,
+        "output": 0,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/scaledown/toolcall:free",
+        "hf": null
+      },
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you suppl…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "org": "Stealth",
+      "releaseDate": "2026-12-04",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "capabilities": [
+        "audio",
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 0,
+        "output": 0,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/stealth/tinsel-alpha",
+        "hf": null
+      },
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
       "org": "StepFun",
@@ -14116,12 +13617,12 @@
       "benchmarks": null
     },
     {
-      "id": "stepfun/step-5-preview",
-      "name": "StepFun: Step 5 Preview",
+      "id": "stepfun/step-5",
+      "name": "StepFun: Step 5",
       "org": "StepFun",
-      "releaseDate": "2026-10-08",
-      "contextWindow": 1000000,
-      "maxOutput": 64000,
+      "releaseDate": "2026-11-30",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
       "modalities": [
         "text",
         "image",
@@ -14144,10 +13645,10 @@
       },
       "links": {
         "official": null,
-        "api": "https://openrouter.ai/stepfun/step-5-preview",
-        "hf": "https://huggingface.co/stepfun-ai/Step-5-Preview"
+        "api": "https://openrouter.ai/stepfun/step-5",
+        "hf": "https://huggingface.co/stepfun-ai/Step-5"
       },
-      "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B act…",
+      "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture wit…",
       "sourceIds": [
         "openrouter"
       ],
@@ -14287,7 +13788,7 @@
       "org": "Tencent",
       "releaseDate": "2026-11-04",
       "contextWindow": 1048576,
-      "maxOutput": 65536,
+      "maxOutput": 943718,
       "modalities": [
         "text",
         "image"
@@ -14301,8 +13802,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.417,
-        "output": 1.2505,
+        "input": 0.834,
+        "output": 2.501,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -14337,8 +13838,8 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.035,
-        "output": 0.1405,
+        "input": 0.07,
+        "output": 0.281,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -14359,7 +13860,7 @@
       "org": "Tencent",
       "releaseDate": "2026-08-28",
       "contextWindow": 1048576,
-      "maxOutput": 64000,
+      "maxOutput": 262144,
       "modalities": [
         "text"
       ],
@@ -14735,40 +14236,8 @@
       "benchmarks": null
     },
     {
-      "id": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "org": "Undi95",
-      "releaseDate": "2023-07-22",
-      "contextWindow": 6144,
-      "maxOutput": 5529,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "structured-output"
-      ],
-      "openWeights": true,
-      "license": null,
-      "pricing": {
-        "input": 0.3,
-        "output": 0.5,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/undi95/remm-slerp-l2-13b",
-        "hf": "https://huggingface.co/Undi95/ReMM-SLERP-L2-13B"
-      },
-      "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
       "id": "upstage/solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "org": "Upstage",
       "releaseDate": "2026-11-24",
       "contextWindow": 524288,
@@ -14794,41 +14263,7 @@
         "api": "https://openrouter.ai/upstage/solar-mini-4-5",
         "hf": null
       },
-      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B tot…",
-      "sourceIds": [
-        "openrouter"
-      ],
-      "benchmarks": null
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "name": "Upstage: Solar Mini 4",
-      "org": "Upstage",
-      "releaseDate": "2026-09-23",
-      "contextWindow": 524288,
-      "maxOutput": 131072,
-      "modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "reasoning",
-        "structured-output",
-        "tool-calling"
-      ],
-      "openWeights": false,
-      "license": null,
-      "pricing": {
-        "input": 0.05,
-        "output": 0.2,
-        "currency": "USD",
-        "unit": "per_1m_tokens"
-      },
-      "links": {
-        "official": null,
-        "api": "https://openrouter.ai/upstage/solar-mini4",
-        "hf": null
-      },
-      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active par…",
+      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B tot…",
       "sourceIds": [
         "openrouter"
       ],
@@ -15594,7 +15029,7 @@
       "name": "Z.ai: GLM 4.7",
       "org": "Z.ai",
       "releaseDate": "2025-12-22",
-      "contextWindow": 204800,
+      "contextWindow": 202752,
       "maxOutput": 131072,
       "modalities": [
         "text"
@@ -15778,7 +15213,7 @@
       "license": null,
       "pricing": {
         "input": 0.007,
-        "output": 6.8,
+        "output": 5.8,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -15811,7 +15246,7 @@
       "openWeights": true,
       "license": null,
       "pricing": {
-        "input": 0.0699,
+        "input": 0.0697,
         "output": 1.4,
         "currency": "USD",
         "unit": "per_1m_tokens"
@@ -15895,6 +15330,44 @@
       "links": {
         "official": null,
         "api": "https://openrouter.ai/z-ai/glm-5.3-flash:batch",
+        "hf": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+      },
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. I…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "org": "Z.ai",
+      "releaseDate": "2026-08-26",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": true,
+      "license": null,
+      "pricing": {
+        "input": 0.08,
+        "output": 0.5,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/z-ai/glm-5.3-flash:tee",
         "hf": "https://huggingface.co/zai-org/GLM-5.3-Flash"
       },
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. I…",
@@ -16042,6 +15515,44 @@
         "hf": "https://huggingface.co/zai-org/GLM-5.3"
       },
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks…",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "org": "Z.ai",
+      "releaseDate": "2026-12-02",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": true,
+      "license": null,
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/z-ai/glm-5.4",
+        "hf": "https://huggingface.co/zai-org/GLM-5.4"
+      },
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer archite…",
       "sourceIds": [
         "openrouter"
       ],
@@ -16235,6 +15746,42 @@
       "org": "DeepSeek",
       "releaseDate": "2026-09-14",
       "contextWindow": 1048576,
+      "maxOutput": 384000,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 0.02,
+        "output": 0.2,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+        "hf": null
+      },
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "org": "DeepSeek",
+      "releaseDate": "2026-09-14",
+      "contextWindow": 1048576,
       "maxOutput": 943718,
       "modalities": [
         "text",
@@ -16249,14 +15796,14 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 0.036,
-        "output": 0.5,
+        "input": 0.3,
+        "output": 1.2,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
       "links": {
         "official": null,
-        "api": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+        "api": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
         "hf": null
       },
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
@@ -16283,8 +15830,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 0.0999,
-        "output": 5,
+        "input": 0.3,
+        "output": 4.4,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -16317,7 +15864,7 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 0.0456,
+        "input": 0.0458,
         "output": 0.27,
         "currency": "USD",
         "unit": "per_1m_tokens"
@@ -16328,6 +15875,46 @@
         "hf": null
       },
       "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "org": "Google",
+      "releaseDate": "2026-11-30",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "capabilities": [
+        "audio",
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 4,
+        "output": 20,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/~google/gemini-carbon-latest",
+        "hf": null
+      },
+      "description": "This model always redirects to the latest model in the Gemini Carbon family.",
       "sourceIds": [
         "openrouter"
       ],
@@ -16374,6 +15961,86 @@
       "benchmarks": null
     },
     {
+      "id": "~google/gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "org": "Google",
+      "releaseDate": "2026-11-30",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "capabilities": [
+        "audio",
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+        "hf": null
+      },
+      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "org": "Google",
+      "releaseDate": "2026-11-30",
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "capabilities": [
+        "audio",
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 3,
+        "output": 15,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/~google/gemini-neon-latest",
+        "hf": null
+      },
+      "description": "This model always redirects to the latest model in the Gemini Neon family.",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "~google/gemini-pro-latest",
       "name": "Google: Gemini Pro Latest",
       "org": "Google",
@@ -16397,8 +16064,8 @@
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },
@@ -16446,6 +16113,44 @@
         "hf": null
       },
       "description": "This model always redirects to the latest model in the Kimi family.",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "org": "MoonshotAI",
+      "releaseDate": "2026-11-30",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 0.2403,
+        "output": 8.1523,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+        "hf": null
+      },
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
       "sourceIds": [
         "openrouter"
       ],
@@ -16632,6 +16337,40 @@
       "benchmarks": null
     },
     {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "org": "Recursive",
+      "releaseDate": "2026-12-02",
+      "contextWindow": 262144,
+      "maxOutput": 235929,
+      "modalities": [
+        "text"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 0,
+        "output": 0,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/~recursive/flint-latest:free",
+        "hf": null
+      },
+      "description": "This model always redirects to the latest model in the Flint family.",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "~unbiased/pareto-latest",
       "name": "Pareto Latest",
       "org": "~Unbiased",
@@ -16734,6 +16473,44 @@
       "benchmarks": null
     },
     {
+      "id": "~z-ai/glm-flash-latest:tee",
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "org": "Z.ai",
+      "releaseDate": "2026-08-27",
+      "contextWindow": 1048576,
+      "maxOutput": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "capabilities": [
+        "reasoning",
+        "structured-output",
+        "tool-calling",
+        "video",
+        "vision"
+      ],
+      "openWeights": false,
+      "license": null,
+      "pricing": {
+        "input": 0.08,
+        "output": 0.5,
+        "currency": "USD",
+        "unit": "per_1m_tokens"
+      },
+      "links": {
+        "official": null,
+        "api": "https://openrouter.ai/~z-ai/glm-flash-latest:tee",
+        "hf": null
+      },
+      "description": "This model always redirects to the latest model in the GLM Flash family.",
+      "sourceIds": [
+        "openrouter"
+      ],
+      "benchmarks": null
+    },
+    {
       "id": "~z-ai/glm-latest",
       "name": "Z.ai: GLM Latest",
       "org": "Z.ai",
@@ -16741,18 +16518,22 @@
       "contextWindow": 1048576,
       "maxOutput": 131072,
       "modalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "capabilities": [
         "reasoning",
         "structured-output",
-        "tool-calling"
+        "tool-calling",
+        "video",
+        "vision"
       ],
       "openWeights": false,
       "license": null,
       "pricing": {
-        "input": 0.0698,
-        "output": 1.32,
+        "input": 1.2,
+        "output": 4,
         "currency": "USD",
         "unit": "per_1m_tokens"
       },

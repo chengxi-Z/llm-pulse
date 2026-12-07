@@ -1,15 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:53:37.585Z",
+  "generatedAt": "2026-12-07T11:45:50.720Z",
   "source": "openrouter-rankings",
   "sourceLabel": "OpenRouter token volume",
   "granularity": "week",
   "weeks": [
-    {
-      "weekStart": "2026-09-14",
-      "tokens": 105731551794552,
-      "complete": true
-    },
     {
       "weekStart": "2026-09-21",
       "tokens": 127509562917167,
@@ -62,11 +57,16 @@
     },
     {
       "weekStart": "2026-11-30",
-      "tokens": 18161369399470,
+      "tokens": 234735552618417,
+      "complete": true
+    },
+    {
+      "weekStart": "2026-12-07",
+      "tokens": 13141513846443,
       "complete": false
     }
   ],
-  "monthlyTokens": 833531735711189,
+  "monthlyTokens": 883194220125061,
   "monthlyDays": 28,
   "note": "OpenRouter public rankings chart: weekly tokens processed across its API. The in-progress week is flagged complete=false and excluded from totals."
 }

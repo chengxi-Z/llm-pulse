@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:53:37.585Z",
+  "generatedAt": "2026-12-07T11:45:50.720Z",
   "source": "Artificial Analysis+OpenRouter+Epoch AI+LiveBench+LMArena",
   "boards": [
     {
@@ -9,7 +9,7 @@
       "description": "AA Intelligence Index v5 综合智能指数全量榜（/leaderboards/models 页内嵌 initialModels 解析），分数越高越好",
       "sourceName": "Artificial Analysis",
       "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
-      "updatedAt": "2026-11-30T11:53:37.585Z",
+      "updatedAt": "2026-12-07T11:45:50.720Z",
       "metric": {
         "name": "AA Intelligence Index",
         "unit": "index",
@@ -328,6 +328,16 @@
         },
         {
           "rank": 32,
+          "model": "MiniMax-M4",
+          "org": "MiniMax",
+          "score": 46.7,
+          "scoreDisplay": "46.7",
+          "releaseDate": "2026-12-03",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 33,
           "model": "Kimi K3.1 Pro",
           "org": "Kimi",
           "score": 46.55,
@@ -337,7 +347,7 @@
           "delta": null
         },
         {
-          "rank": 33,
+          "rank": 34,
           "model": "GPT-6.2 Astra (Low)",
           "org": "OpenAI",
           "score": 45.65,
@@ -347,7 +357,7 @@
           "delta": null
         },
         {
-          "rank": 34,
+          "rank": 35,
           "model": "GPT-6.1 Terra (Xhigh)",
           "org": "OpenAI",
           "score": 45.25,
@@ -357,7 +367,7 @@
           "delta": null
         },
         {
-          "rank": 35,
+          "rank": 36,
           "model": "Gemini 4 Neon (Low)",
           "org": "Google",
           "score": 44.08,
@@ -367,7 +377,7 @@
           "delta": null
         },
         {
-          "rank": 36,
+          "rank": 37,
           "model": "Muse Wonder (Max)",
           "org": "Meta",
           "score": 43.73,
@@ -377,7 +387,7 @@
           "delta": null
         },
         {
-          "rank": 37,
+          "rank": 38,
           "model": "Qwen4 Max",
           "org": "Alibaba",
           "score": 42.79,
@@ -387,7 +397,7 @@
           "delta": null
         },
         {
-          "rank": 38,
+          "rank": 39,
           "model": "GPT-6.1 Terra (High)",
           "org": "OpenAI",
           "score": 42.54,
@@ -397,7 +407,17 @@
           "delta": null
         },
         {
-          "rank": 39,
+          "rank": 40,
+          "model": "GLM-5.4 (Max)",
+          "org": "Z AI",
+          "score": 41.68,
+          "scoreDisplay": "41.7",
+          "releaseDate": "2026-12-02",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 41,
           "model": "Claude Sonnet 5.5 (High, Default Fallback)",
           "org": "Anthropic",
           "score": 41.48,
@@ -407,7 +427,7 @@
           "delta": null
         },
         {
-          "rank": 40,
+          "rank": 42,
           "model": "Gemini 4 Hydrogen (Medium)",
           "org": "Google",
           "score": 41.13,
@@ -417,7 +437,7 @@
           "delta": null
         },
         {
-          "rank": 41,
+          "rank": 43,
           "model": "GPT-6.2 Sol (Low)",
           "org": "OpenAI",
           "score": 40.55,
@@ -427,7 +447,7 @@
           "delta": null
         },
         {
-          "rank": 42,
+          "rank": 44,
           "model": "Muse Wonder (High)",
           "org": "Meta",
           "score": 40.53,
@@ -437,7 +457,7 @@
           "delta": null
         },
         {
-          "rank": 43,
+          "rank": 45,
           "model": "Step 5",
           "org": "StepFun",
           "score": 40.4,
@@ -447,7 +467,7 @@
           "delta": null
         },
         {
-          "rank": 44,
+          "rank": 46,
           "model": "GPT-6.1 Terra (Medium)",
           "org": "OpenAI",
           "score": 38.11,
@@ -457,7 +477,17 @@
           "delta": null
         },
         {
-          "rank": 45,
+          "rank": 47,
+          "model": "Amazon Ergo",
+          "org": "Amazon",
+          "score": 38.02,
+          "scoreDisplay": "38.0",
+          "releaseDate": "2026-12-01",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 48,
           "model": "Claude Haiku 5.5 (Max)",
           "org": "Anthropic",
           "score": 36.54,
@@ -467,7 +497,7 @@
           "delta": null
         },
         {
-          "rank": 46,
+          "rank": 49,
           "model": "Muse Ember (Max)",
           "org": "Meta",
           "score": 36.09,
@@ -477,7 +507,7 @@
           "delta": null
         },
         {
-          "rank": 47,
+          "rank": 50,
           "model": "Grok 4.7 (Xhigh)",
           "org": "SpaceXAI",
           "score": 35.37,
@@ -487,7 +517,7 @@
           "delta": null
         },
         {
-          "rank": 48,
+          "rank": 51,
           "model": "Grok 4.7 (High)",
           "org": "SpaceXAI",
           "score": 35.18,
@@ -497,7 +527,7 @@
           "delta": null
         },
         {
-          "rank": 49,
+          "rank": 52,
           "model": "Claude Opus 5.5 (Low, Default Fallback)",
           "org": "Anthropic",
           "score": 34.75,
@@ -507,7 +537,7 @@
           "delta": null
         },
         {
-          "rank": 50,
+          "rank": 53,
           "model": "Claude Haiku 5.5 (Xhigh)",
           "org": "Anthropic",
           "score": 34.59,
@@ -517,7 +547,7 @@
           "delta": null
         },
         {
-          "rank": 51,
+          "rank": 54,
           "model": "Tencent Hy4",
           "org": "Tencent",
           "score": 34.57,
@@ -527,7 +557,7 @@
           "delta": null
         },
         {
-          "rank": 52,
+          "rank": 55,
           "model": "Muse Ember (Xhigh)",
           "org": "Meta",
           "score": 34.17,
@@ -537,7 +567,17 @@
           "delta": null
         },
         {
-          "rank": 53,
+          "rank": 56,
+          "model": "Ling 3.2 Flash",
+          "org": "InclusionAI",
+          "score": 32.66,
+          "scoreDisplay": "32.7",
+          "releaseDate": null,
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 57,
           "model": "DeepSeek V4.1 Flash 1017 (Max)",
           "org": "DeepSeek",
           "score": 32.4,
@@ -547,17 +587,7 @@
           "delta": null
         },
         {
-          "rank": 54,
-          "model": "GLM-5.3 (Max)",
-          "org": "Z AI",
-          "score": 31.55,
-          "scoreDisplay": "31.6",
-          "releaseDate": "2026-08-18",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 55,
+          "rank": 58,
           "model": "ERNIE 5.5 Flash Preview",
           "org": "Baidu",
           "score": 31.29,
@@ -567,7 +597,7 @@
           "delta": null
         },
         {
-          "rank": 56,
+          "rank": 59,
           "model": "Grok 4.7 (Low)",
           "org": "SpaceXAI",
           "score": 31.13,
@@ -577,7 +607,7 @@
           "delta": null
         },
         {
-          "rank": 57,
+          "rank": 60,
           "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
           "org": "Anthropic",
           "score": 30.87,
@@ -587,7 +617,7 @@
           "delta": null
         },
         {
-          "rank": 58,
+          "rank": 61,
           "model": "Inkling 2 Small",
           "org": "Thinking Machines",
           "score": 30.68,
@@ -597,7 +627,7 @@
           "delta": null
         },
         {
-          "rank": 59,
+          "rank": 62,
           "model": "GPT-6.1 Terra (Non-reasoning)",
           "org": "OpenAI",
           "score": 30.47,
@@ -607,7 +637,7 @@
           "delta": null
         },
         {
-          "rank": 60,
+          "rank": 63,
           "model": "Claude Haiku 5.5 (High)",
           "org": "Anthropic",
           "score": 29.98,
@@ -617,17 +647,17 @@
           "delta": null
         },
         {
-          "rank": 61,
+          "rank": 64,
           "model": "MiMo-V2.6-Pro",
           "org": "Xiaomi",
           "score": 29.94,
           "scoreDisplay": "29.9",
-          "releaseDate": "2026-09-21",
+          "releaseDate": null,
           "votes": null,
           "delta": null
         },
         {
-          "rank": 62,
+          "rank": 65,
           "model": "Ling 3.1 Flash 1019",
           "org": "InclusionAI",
           "score": 29.65,
@@ -637,7 +667,7 @@
           "delta": null
         },
         {
-          "rank": 63,
+          "rank": 66,
           "model": "GPT-6.1 Terra (Low)",
           "org": "OpenAI",
           "score": 29.42,
@@ -647,7 +677,7 @@
           "delta": null
         },
         {
-          "rank": 64,
+          "rank": 67,
           "model": "MiniMax-M3.1-Flash",
           "org": "MiniMax",
           "score": 29.06,
@@ -657,7 +687,7 @@
           "delta": null
         },
         {
-          "rank": 65,
+          "rank": 68,
           "model": "DeepSeek V4.1 Flash 1017 (High)",
           "org": "DeepSeek",
           "score": 28.74,
@@ -667,17 +697,7 @@
           "delta": null
         },
         {
-          "rank": 66,
-          "model": "Step 5 Preview",
-          "org": "StepFun",
-          "score": 28.52,
-          "scoreDisplay": "28.5",
-          "releaseDate": null,
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 67,
+          "rank": 69,
           "model": "Qwen3.8-Flash-Next",
           "org": "Alibaba",
           "score": 28.47,
@@ -687,7 +707,7 @@
           "delta": null
         },
         {
-          "rank": 68,
+          "rank": 70,
           "model": "JoyAI-VL-Preview",
           "org": "Joy Future Academy",
           "score": 27.92,
@@ -697,7 +717,7 @@
           "delta": null
         },
         {
-          "rank": 69,
+          "rank": 71,
           "model": "GPT-6 Luna (Max)",
           "org": "OpenAI",
           "score": 27.86,
@@ -707,7 +727,7 @@
           "delta": null
         },
         {
-          "rank": 70,
+          "rank": 72,
           "model": "GLM-5.3-Flash (Max)",
           "org": "Z AI",
           "score": 27.74,
@@ -717,7 +737,7 @@
           "delta": null
         },
         {
-          "rank": 71,
+          "rank": 73,
           "model": "Gemini 4 Hydrogen (Low)",
           "org": "Google",
           "score": 26.89,
@@ -727,7 +747,7 @@
           "delta": null
         },
         {
-          "rank": 72,
+          "rank": 74,
           "model": "MiMo-V2.6-Flash",
           "org": "Xiaomi",
           "score": 26.83,
@@ -737,7 +757,7 @@
           "delta": null
         },
         {
-          "rank": 73,
+          "rank": 75,
           "model": "Mistral Large 4 (High)",
           "org": "Mistral",
           "score": 26.12,
@@ -747,7 +767,7 @@
           "delta": null
         },
         {
-          "rank": 74,
+          "rank": 76,
           "model": "Claude Sonnet 5.5 (Low, Default Fallback)",
           "org": "Anthropic",
           "score": 25.6,
@@ -757,7 +777,7 @@
           "delta": null
         },
         {
-          "rank": 75,
+          "rank": 77,
           "model": "Muse Spark Open (Xhigh)",
           "org": "Meta",
           "score": 24.88,
@@ -767,7 +787,17 @@
           "delta": null
         },
         {
-          "rank": 76,
+          "rank": 78,
+          "model": "Qwen4 35B A3B (Xhigh)",
+          "org": "Alibaba",
+          "score": 24.71,
+          "scoreDisplay": "24.7",
+          "releaseDate": "2026-12-04",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 79,
           "model": "Claude Haiku 5.5 (Medium)",
           "org": "Anthropic",
           "score": 24.6,
@@ -777,7 +807,17 @@
           "delta": null
         },
         {
-          "rank": 77,
+          "rank": 80,
+          "model": "Tencent Hy4 Flash",
+          "org": "Tencent",
+          "score": 24.3,
+          "scoreDisplay": "24.3",
+          "releaseDate": null,
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 81,
           "model": "Agnes 2.5 Pro Theta",
           "org": "Sapiens AI",
           "score": 24.08,
@@ -787,7 +827,7 @@
           "delta": null
         },
         {
-          "rank": 78,
+          "rank": 82,
           "model": "GPT-6 Luna (Xhigh)",
           "org": "OpenAI",
           "score": 23.45,
@@ -797,7 +837,7 @@
           "delta": null
         },
         {
-          "rank": 79,
+          "rank": 83,
           "model": "Ling-3.2-air",
           "org": "InclusionAI",
           "score": 23.44,
@@ -807,17 +847,7 @@
           "delta": null
         },
         {
-          "rank": 80,
-          "model": "GLM-5.3 (Low)",
-          "org": "Z AI",
-          "score": 23.11,
-          "scoreDisplay": "23.1",
-          "releaseDate": "2026-08-18",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 81,
+          "rank": 84,
           "model": "Mistral Large 4 (Medium)",
           "org": "Mistral",
           "score": 23.08,
@@ -827,7 +857,7 @@
           "delta": null
         },
         {
-          "rank": 82,
+          "rank": 85,
           "model": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
           "org": "Multiverse Computing",
           "score": 23.08,
@@ -837,7 +867,7 @@
           "delta": null
         },
         {
-          "rank": 83,
+          "rank": 86,
           "model": "DeepSeek V4 Pro 0813 (Max)",
           "org": "DeepSeek",
           "score": 23.06,
@@ -847,7 +877,7 @@
           "delta": null
         },
         {
-          "rank": 84,
+          "rank": 87,
           "model": "GPT-6 Luna (High)",
           "org": "OpenAI",
           "score": 21.48,
@@ -857,7 +887,7 @@
           "delta": null
         },
         {
-          "rank": 85,
+          "rank": 88,
           "model": "DeepSeek V4 Pro 0813 (High)",
           "org": "DeepSeek",
           "score": 20.8,
@@ -867,7 +897,7 @@
           "delta": null
         },
         {
-          "rank": 86,
+          "rank": 89,
           "model": "Nanbeige4.3-33B",
           "org": "Nanbeige",
           "score": 20.36,
@@ -877,7 +907,7 @@
           "delta": null
         },
         {
-          "rank": 87,
+          "rank": 90,
           "model": "Inkling 2 Mini",
           "org": "Thinking Machines",
           "score": 20.13,
@@ -887,27 +917,7 @@
           "delta": null
         },
         {
-          "rank": 88,
-          "model": "Qwen3.8 27B (Xhigh)",
-          "org": "Alibaba",
-          "score": 20.11,
-          "scoreDisplay": "20.1",
-          "releaseDate": "2026-08-14",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 89,
-          "model": "MiniMax-M3",
-          "org": "MiniMax",
-          "score": 19.05,
-          "scoreDisplay": "19.1",
-          "releaseDate": null,
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 90,
+          "rank": 91,
           "model": "JT-4.1 Flash 236B A21B",
           "org": "China Mobile",
           "score": 18.95,
@@ -917,7 +927,7 @@
           "delta": null
         },
         {
-          "rank": 91,
+          "rank": 92,
           "model": "Claude Haiku 5.5 (Low)",
           "org": "Anthropic",
           "score": 18.62,
@@ -927,7 +937,7 @@
           "delta": null
         },
         {
-          "rank": 92,
+          "rank": 93,
           "model": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
           "org": "DeepSeek",
           "score": 18.51,
@@ -937,7 +947,7 @@
           "delta": null
         },
         {
-          "rank": 93,
+          "rank": 94,
           "model": "GPT-6 Luna (Medium)",
           "org": "OpenAI",
           "score": 18.45,
@@ -947,7 +957,7 @@
           "delta": null
         },
         {
-          "rank": 94,
+          "rank": 95,
           "model": "K2 Horizon 375B A23B",
           "org": "Institute of Foundation Models",
           "score": 17.79,
@@ -957,7 +967,7 @@
           "delta": null
         },
         {
-          "rank": 95,
+          "rank": 96,
           "model": "Beam 1.0",
           "org": "Reflection",
           "score": 17.66,
@@ -967,27 +977,7 @@
           "delta": null
         },
         {
-          "rank": 96,
-          "model": "Qwen3.8 27B (Medium)",
-          "org": "Alibaba",
-          "score": 17.5,
-          "scoreDisplay": "17.5",
-          "releaseDate": "2026-08-14",
-          "votes": null,
-          "delta": null
-        },
-        {
           "rank": 97,
-          "model": "Qwen3.8 27B (Low)",
-          "org": "Alibaba",
-          "score": 15.69,
-          "scoreDisplay": "15.7",
-          "releaseDate": "2026-08-14",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 98,
           "model": "Solar Pro 4",
           "org": "Upstage",
           "score": 14.16,
@@ -997,7 +987,7 @@
           "delta": null
         },
         {
-          "rank": 99,
+          "rank": 98,
           "model": "K2 Horizon 32B",
           "org": "Institute of Foundation Models",
           "score": 13.88,
@@ -1007,7 +997,7 @@
           "delta": null
         },
         {
-          "rank": 100,
+          "rank": 99,
           "model": "K2 Horizon MoVA 36B A4B",
           "org": "Institute of Foundation Models",
           "score": 13.85,
@@ -1017,7 +1007,7 @@
           "delta": null
         },
         {
-          "rank": 101,
+          "rank": 100,
           "model": "Apodex 1.1",
           "org": "Apodex",
           "score": 13.72,
@@ -1027,7 +1017,7 @@
           "delta": null
         },
         {
-          "rank": 102,
+          "rank": 101,
           "model": "Nemotron 3.5 Super VL",
           "org": "NVIDIA",
           "score": 13.62,
@@ -1037,7 +1027,7 @@
           "delta": null
         },
         {
-          "rank": 103,
+          "rank": 102,
           "model": "DeepSeek V4 Pro 0813 (Non-reasoning)",
           "org": "DeepSeek",
           "score": 12.57,
@@ -1047,7 +1037,7 @@
           "delta": null
         },
         {
-          "rank": 104,
+          "rank": 103,
           "model": "Inkling (Xhigh)",
           "org": "Thinking Machines",
           "score": 12.53,
@@ -1057,7 +1047,7 @@
           "delta": null
         },
         {
-          "rank": 105,
+          "rank": 104,
           "model": "Nemotron 3 Ultra 550B A55B (Reasoning)",
           "org": "NVIDIA",
           "score": 11.76,
@@ -1067,7 +1057,7 @@
           "delta": null
         },
         {
-          "rank": 106,
+          "rank": 105,
           "model": "Gemini 3.5 Flash-Lite",
           "org": "Google",
           "score": 11.66,
@@ -1077,11 +1067,21 @@
           "delta": null
         },
         {
-          "rank": 107,
+          "rank": 106,
           "model": "Inkling (High)",
           "org": "Thinking Machines",
           "score": 11.03,
           "scoreDisplay": "11.0",
+          "releaseDate": null,
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 107,
+          "model": "MiniCPM5-15B-A2.5B",
+          "org": "OpenBMB",
+          "score": 10.85,
+          "scoreDisplay": "10.8",
           "releaseDate": null,
           "votes": null,
           "delta": null
@@ -1108,16 +1108,6 @@
         },
         {
           "rank": 110,
-          "model": "Qwen3.8 27B (Non-reasoning)",
-          "org": "Alibaba",
-          "score": 10.03,
-          "scoreDisplay": "10.0",
-          "releaseDate": "2026-08-14",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 111,
           "model": "GPT-6 Luna (Low)",
           "org": "OpenAI",
           "score": 9.67,
@@ -1127,7 +1117,7 @@
           "delta": null
         },
         {
-          "rank": 112,
+          "rank": 111,
           "model": "GPT-6 Luna (Non-reasoning)",
           "org": "OpenAI",
           "score": 9.44,
@@ -1137,7 +1127,7 @@
           "delta": null
         },
         {
-          "rank": 113,
+          "rank": 112,
           "model": "A.X-K2",
           "org": "SK Telecom",
           "score": 9.04,
@@ -1147,7 +1137,7 @@
           "delta": null
         },
         {
-          "rank": 114,
+          "rank": 113,
           "model": "K2 Horizon 3.7B",
           "org": "Institute of Foundation Models",
           "score": 8.02,
@@ -1157,7 +1147,7 @@
           "delta": null
         },
         {
-          "rank": 115,
+          "rank": 114,
           "model": "K-EXAONE 2.0",
           "org": "LG AI Research",
           "score": 7.56,
@@ -1167,7 +1157,7 @@
           "delta": null
         },
         {
-          "rank": 116,
+          "rank": 115,
           "model": "Muse Glimmer (High)",
           "org": "Meta",
           "score": 6.31,
@@ -1177,7 +1167,7 @@
           "delta": null
         },
         {
-          "rank": 117,
+          "rank": 116,
           "model": "Command A+",
           "org": "Cohere",
           "score": 6.24,
@@ -1187,7 +1177,7 @@
           "delta": null
         },
         {
-          "rank": 118,
+          "rank": 117,
           "model": "LFM3-1.7B",
           "org": "Liquid AI",
           "score": 5.99,
@@ -1197,7 +1187,7 @@
           "delta": null
         },
         {
-          "rank": 119,
+          "rank": 118,
           "model": "Nemotron 3.5 Lightning",
           "org": "NVIDIA",
           "score": 5.53,
@@ -1207,7 +1197,7 @@
           "delta": null
         },
         {
-          "rank": 120,
+          "rank": 119,
           "model": "Gemma 4 E4B (Reasoning)",
           "org": "Google",
           "score": 4.78,
@@ -1217,7 +1207,7 @@
           "delta": null
         },
         {
-          "rank": 121,
+          "rank": 120,
           "model": "Mistral Medium 3.5",
           "org": "Mistral",
           "score": 4.65,
@@ -1227,7 +1217,7 @@
           "delta": null
         },
         {
-          "rank": 122,
+          "rank": 121,
           "model": "Gemma 4 31B (Reasoning)",
           "org": "Google",
           "score": 4.38,
@@ -1237,7 +1227,7 @@
           "delta": null
         },
         {
-          "rank": 123,
+          "rank": 122,
           "model": "Mistral Small 4 (Reasoning)",
           "org": "Mistral",
           "score": 4.3,
@@ -1247,7 +1237,7 @@
           "delta": null
         },
         {
-          "rank": 124,
+          "rank": 123,
           "model": "Gemma 4 26B A4B (Reasoning)",
           "org": "Google",
           "score": 3.97,
@@ -1257,7 +1247,7 @@
           "delta": null
         },
         {
-          "rank": 125,
+          "rank": 124,
           "model": "gpt-oss-120b (High)",
           "org": "OpenAI",
           "score": 3.82,
@@ -1267,7 +1257,7 @@
           "delta": null
         },
         {
-          "rank": 126,
+          "rank": 125,
           "model": "North Mini Code",
           "org": "Cohere",
           "score": 3.37,
@@ -1277,7 +1267,7 @@
           "delta": null
         },
         {
-          "rank": 127,
+          "rank": 126,
           "model": "K2 Horizon 0.9B",
           "org": "Institute of Foundation Models",
           "score": 2.72,
@@ -1287,7 +1277,7 @@
           "delta": null
         },
         {
-          "rank": 128,
+          "rank": 127,
           "model": "NVIDIA Nemotron 3 Nano 4B",
           "org": "NVIDIA",
           "score": 1.82,
@@ -1297,7 +1287,7 @@
           "delta": null
         },
         {
-          "rank": 129,
+          "rank": 128,
           "model": "LFM3-VL-2B",
           "org": "Liquid AI",
           "score": 1.71,
@@ -1314,7 +1304,7 @@
       "description": "按 API 支持的最大上下文长度排序（由 OpenRouter 目录派生，非质量排名）",
       "sourceName": "OpenRouter",
       "sourceUrl": "https://openrouter.ai/models",
-      "updatedAt": "2026-11-30T11:53:37.585Z",
+      "updatedAt": "2026-12-07T11:45:50.720Z",
       "metric": {
         "name": "上下文窗口",
         "unit": "tokens",
@@ -1430,8 +1420,8 @@
           "rank": 1,
           "model": "Claude Fable 5.2",
           "org": "Anthropic",
-          "score": 173.16,
-          "scoreDisplay": "173.2",
+          "score": 172.87,
+          "scoreDisplay": "172.9",
           "votes": null,
           "delta": null
         },
@@ -1439,8 +1429,8 @@
           "rank": 2,
           "model": "Gemini 4 Neon",
           "org": "Google DeepMind",
-          "score": 171.79,
-          "scoreDisplay": "171.8",
+          "score": 171.58,
+          "scoreDisplay": "171.6",
           "votes": null,
           "delta": null
         },
@@ -1448,8 +1438,8 @@
           "rank": 3,
           "model": "GPT-6.2 Astra",
           "org": "OpenAI",
-          "score": 171.64,
-          "scoreDisplay": "171.6",
+          "score": 171.38,
+          "scoreDisplay": "171.4",
           "votes": null,
           "delta": null
         },
@@ -1457,8 +1447,8 @@
           "rank": 4,
           "model": "Gemini 4 Carbon",
           "org": "Google DeepMind",
-          "score": 169.1,
-          "scoreDisplay": "169.1",
+          "score": 168.89,
+          "scoreDisplay": "168.9",
           "votes": null,
           "delta": null
         },
@@ -1466,125 +1456,125 @@
           "rank": 5,
           "model": "GPT-6 Astra",
           "org": "OpenAI",
-          "score": 169.09,
-          "scoreDisplay": "169.1",
+          "score": 168.87,
+          "scoreDisplay": "168.9",
           "votes": null,
           "delta": null
         },
         {
           "rank": 6,
-          "model": "Claude Opus 5.5",
-          "org": "Anthropic",
-          "score": 168.51,
-          "scoreDisplay": "168.5",
+          "model": "GPT-6.1 Sol",
+          "org": "OpenAI",
+          "score": 168.29,
+          "scoreDisplay": "168.3",
           "votes": null,
           "delta": null
         },
         {
           "rank": 7,
-          "model": "GPT-6.1 Sol",
-          "org": "OpenAI",
-          "score": 168.49,
-          "scoreDisplay": "168.5",
+          "model": "Claude Opus 5.5",
+          "org": "Anthropic",
+          "score": 168.27,
+          "scoreDisplay": "168.3",
           "votes": null,
           "delta": null
         },
         {
           "rank": 8,
-          "model": "GPT-6.1 Terra",
+          "model": "GPT-6.2 Sol",
           "org": "OpenAI",
-          "score": 167.35,
-          "scoreDisplay": "167.3",
+          "score": 168.08,
+          "scoreDisplay": "168.1",
           "votes": null,
           "delta": null
         },
         {
           "rank": 9,
-          "model": "Claude Fable 5.1",
-          "org": "Anthropic",
-          "score": 166.94,
-          "scoreDisplay": "166.9",
+          "model": "GPT-6.1 Terra",
+          "org": "OpenAI",
+          "score": 167.13,
+          "scoreDisplay": "167.1",
           "votes": null,
           "delta": null
         },
         {
           "rank": 10,
-          "model": "Gemini 4 Hydrogen",
-          "org": "Google DeepMind",
-          "score": 166.53,
-          "scoreDisplay": "166.5",
+          "model": "Claude Fable 5.1",
+          "org": "Anthropic",
+          "score": 166.71,
+          "scoreDisplay": "166.7",
           "votes": null,
           "delta": null
         },
         {
           "rank": 11,
-          "model": "Gemini 4 Argon",
+          "model": "Gemini 4 Hydrogen",
           "org": "Google DeepMind",
-          "score": 166.52,
-          "scoreDisplay": "166.5",
+          "score": 166.29,
+          "scoreDisplay": "166.3",
           "votes": null,
           "delta": null
         },
         {
           "rank": 12,
-          "model": "Claude Sonnet 5.5",
-          "org": "Anthropic",
-          "score": 166.43,
-          "scoreDisplay": "166.4",
+          "model": "Gemini 4 Argon",
+          "org": "Google DeepMind",
+          "score": 166.28,
+          "scoreDisplay": "166.3",
           "votes": null,
           "delta": null
         },
         {
           "rank": 13,
-          "model": "Claude Opus 5",
+          "model": "Claude Sonnet 5.5",
           "org": "Anthropic",
-          "score": 164.63,
-          "scoreDisplay": "164.6",
+          "score": 166.15,
+          "scoreDisplay": "166.2",
           "votes": null,
           "delta": null
         },
         {
           "rank": 14,
-          "model": "Claude Fable 5",
+          "model": "Claude Opus 5",
           "org": "Anthropic",
-          "score": 164.12,
-          "scoreDisplay": "164.1",
+          "score": 164.41,
+          "scoreDisplay": "164.4",
           "votes": null,
           "delta": null
         },
         {
           "rank": 15,
-          "model": "GPT-6 Sol",
-          "org": "OpenAI",
-          "score": 163.69,
-          "scoreDisplay": "163.7",
+          "model": "Claude Fable 5",
+          "org": "Anthropic",
+          "score": 163.93,
+          "scoreDisplay": "163.9",
           "votes": null,
           "delta": null
         },
         {
           "rank": 16,
-          "model": "GPT-5.6 Sol",
+          "model": "GPT-6 Sol",
           "org": "OpenAI",
-          "score": 162.97,
-          "scoreDisplay": "163.0",
+          "score": 163.54,
+          "scoreDisplay": "163.5",
           "votes": null,
           "delta": null
         },
         {
           "rank": 17,
-          "model": "GPT-5.5 Pro",
+          "model": "GPT-5.6 Sol",
           "org": "OpenAI",
-          "score": 162.78,
+          "score": 162.79,
           "scoreDisplay": "162.8",
           "votes": null,
           "delta": null
         },
         {
           "rank": 18,
-          "model": "GPT-6.2 Sol",
+          "model": "GPT-5.5 Pro",
           "org": "OpenAI",
-          "score": 162.63,
-          "scoreDisplay": "162.6",
+          "score": 162.69,
+          "scoreDisplay": "162.7",
           "votes": null,
           "delta": null
         },
@@ -1592,8 +1582,8 @@
           "rank": 19,
           "model": "Muse Wonder",
           "org": "Meta AI",
-          "score": 161.84,
-          "scoreDisplay": "161.8",
+          "score": 161.66,
+          "scoreDisplay": "161.7",
           "votes": null,
           "delta": null
         },
@@ -1601,8 +1591,8 @@
           "rank": 20,
           "model": "Kimi K3.1 Pro",
           "org": "Moonshot",
-          "score": 161.11,
-          "scoreDisplay": "161.1",
+          "score": 160.92,
+          "scoreDisplay": "160.9",
           "votes": null,
           "delta": null
         },
@@ -1610,8 +1600,8 @@
           "rank": 21,
           "model": "GPT-5.6 Terra",
           "org": "OpenAI",
-          "score": 160.74,
-          "scoreDisplay": "160.7",
+          "score": 160.62,
+          "scoreDisplay": "160.6",
           "votes": null,
           "delta": null
         },
@@ -1619,8 +1609,8 @@
           "rank": 22,
           "model": "GPT-5.4 Pro",
           "org": "OpenAI",
-          "score": 160.3,
-          "scoreDisplay": "160.3",
+          "score": 160.19,
+          "scoreDisplay": "160.2",
           "votes": null,
           "delta": null
         },
@@ -1628,8 +1618,8 @@
           "rank": 23,
           "model": "Claude Haiku 5.5",
           "org": "Anthropic",
-          "score": 160.19,
-          "scoreDisplay": "160.2",
+          "score": 160.08,
+          "scoreDisplay": "160.1",
           "votes": null,
           "delta": null
         },
@@ -1637,8 +1627,8 @@
           "rank": 24,
           "model": "GPT-5.5",
           "org": "OpenAI",
-          "score": 160.19,
-          "scoreDisplay": "160.2",
+          "score": 160.05,
+          "scoreDisplay": "160.1",
           "votes": null,
           "delta": null
         },
@@ -1646,8 +1636,8 @@
           "rank": 25,
           "model": "Qwen4-Max",
           "org": "Alibaba",
-          "score": 159.97,
-          "scoreDisplay": "160.0",
+          "score": 159.8,
+          "scoreDisplay": "159.8",
           "votes": null,
           "delta": null
         },
@@ -1655,8 +1645,8 @@
           "rank": 26,
           "model": "Claude Opus 4.8",
           "org": "Anthropic",
-          "score": 159.87,
-          "scoreDisplay": "159.9",
+          "score": 159.71,
+          "scoreDisplay": "159.7",
           "votes": null,
           "delta": null
         },
@@ -1664,8 +1654,8 @@
           "rank": 27,
           "model": "DeepSeek V4.1 Flash 1017",
           "org": "DeepSeek",
-          "score": 159.39,
-          "scoreDisplay": "159.4",
+          "score": 159.23,
+          "scoreDisplay": "159.2",
           "votes": null,
           "delta": null
         },
@@ -1673,35 +1663,35 @@
           "rank": 28,
           "model": "Gemini 3.8 Flash",
           "org": "Google DeepMind",
-          "score": 158.8,
-          "scoreDisplay": "158.8",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 29,
-          "model": "Muse Ember",
-          "org": "Meta AI",
-          "score": 158.7,
-          "scoreDisplay": "158.7",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 30,
-          "model": "Kimi K3",
-          "org": "Moonshot",
-          "score": 158.55,
+          "score": 158.6,
           "scoreDisplay": "158.6",
           "votes": null,
           "delta": null
         },
         {
-          "rank": 31,
+          "rank": 29,
+          "model": "Kimi K3",
+          "org": "Moonshot",
+          "score": 158.37,
+          "scoreDisplay": "158.4",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 30,
           "model": "Gemini 3.7 Flash",
           "org": "Google DeepMind",
-          "score": 158.39,
-          "scoreDisplay": "158.4",
+          "score": 158.21,
+          "scoreDisplay": "158.2",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 31,
+          "model": "Muse Ember",
+          "org": "Meta AI",
+          "score": 158.14,
+          "scoreDisplay": "158.1",
           "votes": null,
           "delta": null
         },
@@ -1709,8 +1699,8 @@
           "rank": 32,
           "model": "Muse Spark 1.3",
           "org": "Meta AI",
-          "score": 158.2,
-          "scoreDisplay": "158.2",
+          "score": 158.05,
+          "scoreDisplay": "158.1",
           "votes": null,
           "delta": null
         },
@@ -1718,8 +1708,8 @@
           "rank": 33,
           "model": "GPT-5.4",
           "org": "OpenAI",
-          "score": 157.88,
-          "scoreDisplay": "157.9",
+          "score": 157.77,
+          "scoreDisplay": "157.8",
           "votes": null,
           "delta": null
         },
@@ -1727,8 +1717,8 @@
           "rank": 34,
           "model": "Grok 4.6",
           "org": "xAI",
-          "score": 157.75,
-          "scoreDisplay": "157.8",
+          "score": 157.63,
+          "scoreDisplay": "157.6",
           "votes": null,
           "delta": null
         },
@@ -1736,8 +1726,8 @@
           "rank": 35,
           "model": "Qwen 3.8 Max",
           "org": "Alibaba",
-          "score": 157.55,
-          "scoreDisplay": "157.6",
+          "score": 157.45,
+          "scoreDisplay": "157.4",
           "votes": null,
           "delta": null
         },
@@ -1745,8 +1735,8 @@
           "rank": 36,
           "model": "Claude Opus 4.7",
           "org": "Anthropic",
-          "score": 157.48,
-          "scoreDisplay": "157.5",
+          "score": 157.34,
+          "scoreDisplay": "157.3",
           "votes": null,
           "delta": null
         },
@@ -1754,8 +1744,8 @@
           "rank": 37,
           "model": "GPT-5.2 Pro",
           "org": "OpenAI",
-          "score": 157.36,
-          "scoreDisplay": "157.4",
+          "score": 157.33,
+          "scoreDisplay": "157.3",
           "votes": null,
           "delta": null
         },
@@ -1763,8 +1753,8 @@
           "rank": 38,
           "model": "GLM-5.3",
           "org": "Z.ai (Zhipu AI)",
-          "score": 157.03,
-          "scoreDisplay": "157.0",
+          "score": 156.87,
+          "scoreDisplay": "156.9",
           "votes": null,
           "delta": null
         },
@@ -1772,8 +1762,8 @@
           "rank": 39,
           "model": "DeepSeek V4.1 Flash",
           "org": "DeepSeek",
-          "score": 156.98,
-          "scoreDisplay": "157.0",
+          "score": 156.86,
+          "scoreDisplay": "156.9",
           "votes": null,
           "delta": null
         },
@@ -1781,8 +1771,8 @@
           "rank": 40,
           "model": "Claude Sonnet 5",
           "org": "Anthropic",
-          "score": 156.87,
-          "scoreDisplay": "156.9",
+          "score": 156.75,
+          "scoreDisplay": "156.8",
           "votes": null,
           "delta": null
         }
@@ -1794,7 +1784,7 @@
       "description": "Epoch AI 复评的 GPQA Diamond 正确率（0–100，%），研究生级科学问答。仅收录 Epoch 已完成复评的模型，未收录不代表能力低；更多模型可查看 ECI 指数榜。",
       "sourceName": "Epoch AI",
       "sourceUrl": "https://epoch.ai/data/ai-benchmarking-dashboard",
-      "updatedAt": "2026-11-30T11:53:37.585Z",
+      "updatedAt": "2026-12-07T11:45:50.720Z",
       "metric": {
         "name": "accuracy",
         "unit": "score",
@@ -1848,6 +1838,15 @@
         },
         {
           "rank": 6,
+          "model": "GPT-6.2 SOL",
+          "org": "OpenAI",
+          "score": 0.9621,
+          "scoreDisplay": "96.2",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 7,
           "model": "Claude Fable 5.2 Fallback",
           "org": "Anthropic",
           "score": 0.9602,
@@ -1856,7 +1855,7 @@
           "delta": null
         },
         {
-          "rank": 7,
+          "rank": 8,
           "model": "GPT-6 Astra",
           "org": "OpenAI",
           "score": 0.9577,
@@ -1865,7 +1864,7 @@
           "delta": null
         },
         {
-          "rank": 8,
+          "rank": 9,
           "model": "Claude Sonnet 5.5",
           "org": "Anthropic",
           "score": 0.9558,
@@ -1874,7 +1873,7 @@
           "delta": null
         },
         {
-          "rank": 9,
+          "rank": 10,
           "model": "Gemini-3.8 Flash",
           "org": "Google DeepMind",
           "score": 0.9539,
@@ -1883,7 +1882,7 @@
           "delta": null
         },
         {
-          "rank": 10,
+          "rank": 11,
           "model": "GPT-6.1 SOL",
           "org": "OpenAI",
           "score": 0.9539,
@@ -1892,7 +1891,7 @@
           "delta": null
         },
         {
-          "rank": 11,
+          "rank": 12,
           "model": "Gemini-3.7 Flash",
           "org": "Google DeepMind",
           "score": 0.9482,
@@ -1901,7 +1900,7 @@
           "delta": null
         },
         {
-          "rank": 12,
+          "rank": 13,
           "model": "GPT-5.4 Pro 2026.03.05",
           "org": "OpenAI",
           "score": 0.946,
@@ -1910,7 +1909,7 @@
           "delta": null
         },
         {
-          "rank": 13,
+          "rank": 14,
           "model": "Gemini-3.1 Pro Preview",
           "org": "Google DeepMind",
           "score": 0.9444,
@@ -1919,7 +1918,7 @@
           "delta": null
         },
         {
-          "rank": 14,
+          "rank": 15,
           "model": "GPT-6 SOL",
           "org": "OpenAI",
           "score": 0.9432,
@@ -1928,7 +1927,7 @@
           "delta": null
         },
         {
-          "rank": 15,
+          "rank": 16,
           "model": "GPT-6.1 Terra",
           "org": "OpenAI",
           "score": 0.9432,
@@ -1937,7 +1936,7 @@
           "delta": null
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "Kimi K3.1 Pro Together",
           "org": "Moonshot",
           "score": 0.9419,
@@ -1946,7 +1945,7 @@
           "delta": null
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "Gemini-3.6 Flash",
           "org": "Google DeepMind",
           "score": 0.9413,
@@ -1955,7 +1954,7 @@
           "delta": null
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "Gemini-3.1 Pro Preview",
           "org": "Google DeepMind",
           "score": 0.941,
@@ -1964,7 +1963,7 @@
           "delta": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Claude Opus 5.5 Fallback",
           "org": "Anthropic",
           "score": 0.9407,
@@ -1973,7 +1972,7 @@
           "delta": null
         },
         {
-          "rank": 20,
+          "rank": 21,
           "model": "GPT-5.5 PRE Release",
           "org": "OpenAI",
           "score": 0.94,
@@ -1982,7 +1981,7 @@
           "delta": null
         },
         {
-          "rank": 21,
+          "rank": 22,
           "model": "Grok-4.6",
           "org": "xAI",
           "score": 0.94,
@@ -1991,7 +1990,7 @@
           "delta": null
         },
         {
-          "rank": 22,
+          "rank": 23,
           "model": "Qwen4 Max",
           "org": "Alibaba",
           "score": 0.94,
@@ -2000,7 +1999,7 @@
           "delta": null
         },
         {
-          "rank": 23,
+          "rank": 24,
           "model": "GPT-5.5 Pro PRE Release",
           "org": "OpenAI",
           "score": 0.9392,
@@ -2009,17 +2008,8 @@
           "delta": null
         },
         {
-          "rank": 24,
-          "model": "Claude Fable 5.2",
-          "org": "Anthropic",
-          "score": 0.9388,
-          "scoreDisplay": "93.9",
-          "votes": null,
-          "delta": null
-        },
-        {
           "rank": 25,
-          "model": "Claude Fable 5 Fallback",
+          "model": "Claude Fable 5.2",
           "org": "Anthropic",
           "score": 0.9388,
           "scoreDisplay": "93.9",
@@ -2034,7 +2024,7 @@
       "description": "Epoch AI 复评的 SWE-bench Verified 通过率（0–100，%），衡量真实代码修复能力。仅收录 Epoch 已完成复评的模型，未收录不代表能力低；更多模型可查看 ECI 指数榜。",
       "sourceName": "Epoch AI",
       "sourceUrl": "https://epoch.ai/data/ai-benchmarking-dashboard",
-      "updatedAt": "2026-11-30T11:53:37.585Z",
+      "updatedAt": "2026-12-07T11:45:50.720Z",
       "metric": {
         "name": "pass rate",
         "unit": "score",
@@ -2409,6 +2399,15 @@
         },
         {
           "rank": 15,
+          "model": "MiniMax M4",
+          "org": "MiniMax",
+          "score": 72.96,
+          "scoreDisplay": "73.0",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 16,
           "model": "Muse Wonder 1.0",
           "org": "Other",
           "score": 70.7,
@@ -2417,7 +2416,7 @@
           "delta": null
         },
         {
-          "rank": 16,
+          "rank": 17,
           "model": "DeepSeek V4.1 Flash 1017",
           "org": "DeepSeek",
           "score": 70.26,
@@ -2426,7 +2425,7 @@
           "delta": null
         },
         {
-          "rank": 17,
+          "rank": 18,
           "model": "Claude Haiku 5.5",
           "org": "Anthropic",
           "score": 68.94,
@@ -2435,7 +2434,7 @@
           "delta": null
         },
         {
-          "rank": 18,
+          "rank": 19,
           "model": "Kimi K3.1 Pro",
           "org": "Moonshot AI",
           "score": 68.65,
@@ -2444,7 +2443,7 @@
           "delta": null
         },
         {
-          "rank": 19,
+          "rank": 20,
           "model": "Muse Spark 1.3",
           "org": "Other",
           "score": 68.59,
@@ -2453,7 +2452,16 @@
           "delta": null
         },
         {
-          "rank": 20,
+          "rank": 21,
+          "model": "GLM-5.4",
+          "org": "Z.ai",
+          "score": 68.17,
+          "scoreDisplay": "68.2",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 22,
           "model": "Grok-4.7",
           "org": "xAI",
           "score": 67.91,
@@ -2462,7 +2470,7 @@
           "delta": null
         },
         {
-          "rank": 21,
+          "rank": 23,
           "model": "GPT-5.6 Terra",
           "org": "OpenAI",
           "score": 67.15,
@@ -2471,7 +2479,7 @@
           "delta": null
         },
         {
-          "rank": 22,
+          "rank": 24,
           "model": "MiMo V2.6 Pro",
           "org": "Xiaomi",
           "score": 66.11,
@@ -2480,7 +2488,7 @@
           "delta": null
         },
         {
-          "rank": 23,
+          "rank": 25,
           "model": "Kimi K3",
           "org": "Moonshot AI",
           "score": 64.98,
@@ -2489,7 +2497,7 @@
           "delta": null
         },
         {
-          "rank": 24,
+          "rank": 26,
           "model": "MiniMax M3.1 Flash",
           "org": "MiniMax",
           "score": 63.67,
@@ -2498,7 +2506,7 @@
           "delta": null
         },
         {
-          "rank": 25,
+          "rank": 27,
           "model": "Grok-4.6",
           "org": "xAI",
           "score": 63.51,
@@ -2507,7 +2515,16 @@
           "delta": null
         },
         {
-          "rank": 26,
+          "rank": 28,
+          "model": "Ergo 1.0",
+          "org": "Other",
+          "score": 63.13,
+          "scoreDisplay": "63.1",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 29,
           "model": "Inkling-2 Small",
           "org": "Thinking Machines Lab",
           "score": 62.82,
@@ -2516,7 +2533,16 @@
           "delta": null
         },
         {
-          "rank": 27,
+          "rank": 30,
+          "model": "Qwen4 35B A3B",
+          "org": "Other",
+          "score": 61.13,
+          "scoreDisplay": "61.1",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 31,
           "model": "Qwen3.8 Max",
           "org": "Other",
           "score": 60.92,
@@ -2525,7 +2551,7 @@
           "delta": null
         },
         {
-          "rank": 28,
+          "rank": 32,
           "model": "GLM-5.3 Flash",
           "org": "Z.ai",
           "score": 60.67,
@@ -2534,7 +2560,7 @@
           "delta": null
         },
         {
-          "rank": 29,
+          "rank": 33,
           "model": "GPT-6 Luna",
           "org": "OpenAI",
           "score": 60.42,
@@ -2543,7 +2569,7 @@
           "delta": null
         },
         {
-          "rank": 30,
+          "rank": 34,
           "model": "Mistral Large 4.0",
           "org": "Mistral AI",
           "score": 60.27,
@@ -2552,7 +2578,7 @@
           "delta": null
         },
         {
-          "rank": 31,
+          "rank": 35,
           "model": "Gemini-3.8 Flash",
           "org": "Google",
           "score": 57.26,
@@ -2561,7 +2587,7 @@
           "delta": null
         },
         {
-          "rank": 32,
+          "rank": 36,
           "model": "Inkling-2 Mini",
           "org": "Thinking Machines Lab",
           "score": 54.93,
@@ -2570,7 +2596,7 @@
           "delta": null
         },
         {
-          "rank": 33,
+          "rank": 37,
           "model": "Step-5 Preview",
           "org": "StepFun",
           "score": 54.89,
@@ -2579,7 +2605,7 @@
           "delta": null
         },
         {
-          "rank": 34,
+          "rank": 38,
           "model": "Qwen3.8 27B",
           "org": "Other",
           "score": 54.05,
@@ -2588,7 +2614,7 @@
           "delta": null
         },
         {
-          "rank": 35,
+          "rank": 39,
           "model": "Muse Spark Open",
           "org": "Other",
           "score": 48.53,
@@ -2597,7 +2623,7 @@
           "delta": null
         },
         {
-          "rank": 36,
+          "rank": 40,
           "model": "Smaug Nemotron-3.5 Nvfp4",
           "org": "NVIDIA",
           "score": 47.04,
@@ -2606,7 +2632,7 @@
           "delta": null
         },
         {
-          "rank": 37,
+          "rank": 41,
           "model": "Nemotron Super VL 3.5",
           "org": "NVIDIA",
           "score": 47.01,
@@ -2615,7 +2641,7 @@
           "delta": null
         },
         {
-          "rank": 38,
+          "rank": 42,
           "model": "Inkling",
           "org": "Thinking Machines Lab",
           "score": 44.32,
@@ -2624,7 +2650,7 @@
           "delta": null
         },
         {
-          "rank": 39,
+          "rank": 43,
           "model": "Nemotron Super VL 3.5 Nvfp4",
           "org": "NVIDIA",
           "score": 42.27,
@@ -2633,7 +2659,7 @@
           "delta": null
         },
         {
-          "rank": 40,
+          "rank": 44,
           "model": "Mistral Large 4",
           "org": "Mistral AI",
           "score": 40.87,
@@ -2642,7 +2668,7 @@
           "delta": null
         },
         {
-          "rank": 41,
+          "rank": 45,
           "model": "Gemma 4 31B",
           "org": "Google",
           "score": 32.43,
@@ -2658,7 +2684,7 @@
       "description": "人类盲测偏好的 Arena Score 排名（HF 数据集 text/latest 快照，11 个字段）",
       "sourceName": "LMArena",
       "sourceUrl": "https://lmarena.ai/leaderboard",
-      "updatedAt": "2026-11-30T04:02:19.000Z",
+      "updatedAt": "2026-12-05T04:04:39.000Z",
       "metric": {
         "name": "Arena Score",
         "unit": "elo",
@@ -3573,7 +3599,7 @@
       "description": "按 OpenRouter 输出价格从低到高排序（由目录价格派生，非质量排名）",
       "sourceName": "OpenRouter",
       "sourceUrl": "https://openrouter.ai/models",
-      "updatedAt": "2026-11-30T11:53:37.585Z",
+      "updatedAt": "2026-12-07T11:45:50.720Z",
       "metric": {
         "name": "输出价格",
         "unit": "USD/1M tokens",
@@ -3591,7 +3617,7 @@
         },
         {
           "rank": 2,
-          "model": "Solar Mini 4.5 (Preview)",
+          "model": "Solar Mini 4.5",
           "org": "Upstage",
           "score": 0.04,
           "scoreDisplay": "$0.04 / 1M",
@@ -3600,15 +3626,6 @@
         },
         {
           "rank": 3,
-          "model": "Gemma 3 4B",
-          "org": "Google",
-          "score": 0.05,
-          "scoreDisplay": "$0.05 / 1M",
-          "votes": null,
-          "delta": null
-        },
-        {
-          "rank": 4,
           "model": "Llama 3 8B Lunaris",
           "org": "Sao10K",
           "score": 0.05,
@@ -3617,7 +3634,7 @@
           "delta": null
         },
         {
-          "rank": 5,
+          "rank": 4,
           "model": "Ling 3.0 Flash",
           "org": "inclusionAI",
           "score": 0.063,
@@ -3626,7 +3643,7 @@
           "delta": null
         },
         {
-          "rank": 6,
+          "rank": 5,
           "model": "GLM 5.3 Flash (batch)",
           "org": "Z.ai",
           "score": 0.068,
@@ -3635,7 +3652,7 @@
           "delta": null
         },
         {
-          "rank": 7,
+          "rank": 6,
           "model": "Ministral 3 8B 2512 (batch)",
           "org": "Mistral",
           "score": 0.075,
@@ -3644,7 +3661,7 @@
           "delta": null
         },
         {
-          "rank": 8,
+          "rank": 7,
           "model": "Llama 3.1 8B Instruct",
           "org": "Meta",
           "score": 0.08,
@@ -3653,7 +3670,7 @@
           "delta": null
         },
         {
-          "rank": 9,
+          "rank": 8,
           "model": "Mistral Small 3",
           "org": "Mistral",
           "score": 0.08,
@@ -3662,8 +3679,17 @@
           "delta": null
         },
         {
-          "rank": 10,
+          "rank": 9,
           "model": "GLM 5.3 Flash",
+          "org": "Z.ai",
+          "score": 0.0815,
+          "scoreDisplay": "$0.0815 / 1M",
+          "votes": null,
+          "delta": null
+        },
+        {
+          "rank": 10,
+          "model": "GLM Flash Latest",
           "org": "Z.ai",
           "score": 0.0815,
           "scoreDisplay": "$0.0815 / 1M",
