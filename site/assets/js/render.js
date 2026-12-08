@@ -20,6 +20,13 @@ import { t, getLang } from './i18n.js';
 import { filterAihotNews, filterAihotSources } from './aihot-scope.mjs';
 import { createCompare } from './compare.js';
 import { findGapModels, matchesModelNames, modelKey } from './ranking-gaps.js';
+import {
+  RANK_CHART_COUNTS,
+  buildRankChartGeometry,
+  rankChartSvg,
+  rankChartAxisMin,
+  exportRankChartPng,
+} from './rank-chart.js';
 
 /* External-data links must pass the http(s) allowlist; internal links stay as-is. */
 const safeHref = safeHttpUrl;
@@ -1168,6 +1175,7 @@ export function initRankings(data) {
   }
 
   let active = 0;
+  let chartCount = 60;
   const expandedBoards = new Set();
   const rawHash = String(location.hash || '').replace(/^#/, '').replace(/^board-/, '');
   const hashIndex = boards.findIndex((board) => board.id === rawHash);
@@ -1195,7 +1203,9 @@ export function initRankings(data) {
   const drawPanel = () => {
     const board = boards[active];
     panelEl.setAttribute('aria-labelledby', `ranking-tab-${active}`);
-    panelEl.innerHTML = rankingsBoardHtml(board, active, expandedBoards.has(board.id), boards);
+    /* #rankings-board is the panel wrapper; leave room for the rank-panel padding. */
+    const availableWidth = Math.max(240, panelEl.clientWidth - 88);
+    panelEl.innerHTML = rankingsBoardHtml(board, active, expandedBoards.has(board.id), boards, chartCount, availableWidth);
   };
 
   const selectBoard = (index, focus = false) => {
@@ -1248,6 +1258,41 @@ export function initRankings(data) {
     if (button) selectBoard(Number(button.dataset.boardIndex), true);
   });
   panelEl.addEventListener('click', (event) => {
+    const exportButton = event.target.closest('[data-rank-chart-export]');
+    if (exportButton) {
+      const board = boards[active];
+      const entries = Array.isArray(board && board.entries) ? board.entries : [];
+      const label = exportButton.querySelector('[data-export-label]') || exportButton;
+      const original = label.textContent;
+      exportButton.disabled = true;
+      exportButton.setAttribute('aria-busy', 'true');
+      label.textContent = t('rankings.chart.exporting');
+      exportRankChartPng({
+        entries,
+        count: chartCount,
+        boardId: board && board.id,
+        boardTitle: boardName(board),
+        metricName: boardMetricName(board) || t('ui.metricFallback'),
+        sourceName: board && board.sourceName,
+        updatedAt: board && board.updatedAt,
+        metric: board && board.metric,
+      })
+        .then(() => {
+          label.textContent = t('rankings.chart.exported');
+        })
+        .catch((error) => {
+          reportRuntime('#rankings-board chart export', error);
+          label.textContent = t('rankings.chart.exportFailed');
+        })
+        .finally(() => {
+          window.setTimeout(() => {
+            exportButton.disabled = false;
+            exportButton.removeAttribute('aria-busy');
+            label.textContent = original;
+          }, 1600);
+        });
+      return;
+    }
     const gapButton = event.target.closest('[data-gap-model]');
     if (gapButton) {
       jumpToReferenceModel(gapButton.dataset.gapModel, gapButton.dataset.gapReference);
@@ -1261,6 +1306,14 @@ export function initRankings(data) {
     drawPanel();
     const nextButton = panelEl.querySelector('[data-rank-expand]');
     if (nextButton && nextButton.focus) nextButton.focus();
+  });
+  panelEl.addEventListener('change', (event) => {
+    const select = event.target.closest('[data-rank-chart-count]');
+    if (!select) return;
+    chartCount = select.value === 'all' ? 'all' : Number(select.value) || 60;
+    drawPanel();
+    const nextSelect = panelEl.querySelector('[data-rank-chart-count]');
+    if (nextSelect && nextSelect.focus) nextSelect.focus();
   });
   tabsEl.addEventListener('keydown', (event) => {
     if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
@@ -1310,7 +1363,18 @@ function boardShareButton(board, entries, metricName) {
   return `<button ${attrs}>${SHARE_ICON}</button>`;
 }
 
-function rankingsBoardHtml(board, index, expanded = false, boards = []) {
+function chartCountOptions(value) {
+  const selected = (option) => (String(value) === String(option) ? ' selected' : '');
+  return [
+    ...RANK_CHART_COUNTS.map(
+      (option) =>
+        `<option value="${option}"${selected(option)}>${esc(t('rankings.chart.optionTop', { n: intlNumber(option) }))}</option>`
+    ),
+    `<option value="all"${selected('all')}>${esc(t('rankings.chart.optionAll'))}</option>`,
+  ].join('');
+}
+
+function rankingsBoardHtml(board, index, expanded = false, boards = [], chartCount = 60, availableWidth = 1064) {
   const entries = Array.isArray(board.entries) ? board.entries : [];
   const visibleEntries = expanded ? entries : entries.slice(0, 10);
   const gaps = findGapModels(board, boards);
@@ -1319,6 +1383,40 @@ function rankingsBoardHtml(board, index, expanded = false, boards = []) {
   const higher = metric.higherIsBetter !== false;
   const hasVotes = entries.some((entry) => entry.votes != null);
   const hasDelta = entries.some((entry) => entry.delta != null);
+  const chartGeo = entries.length >= 2 ? buildRankChartGeometry(entries, chartCount, { width: availableWidth, metric }) : null;
+  const chartBlock = chartGeo
+    ? `<div class="rank-chart" role="group" aria-label="${esc(t('rankings.chart.groupAria', { metric: metricName }))}">
+      <div class="rank-chart-head">
+        <div class="rank-chart-heading">
+          <p class="eyebrow"><span class="eyebrow-idx">${esc(String(index + 1).padStart(2, '0'))}</span> ${esc(
+            t('rankings.chart.label')
+          )} <span class="eyebrow-en">/ DISTRIBUTION</span></p>
+          <h3 class="rank-chart-title">${esc(
+            t('rankings.chart.title', { metric: metricName, n: intlNumber(chartGeo.bars.length) })
+          )}</h3>
+        </div>
+        <div class="rank-chart-actions">
+          <label class="rank-chart-count">
+            <span>${esc(t('rankings.chart.countLabel'))}</span>
+            <select data-rank-chart-count aria-label="${esc(t('rankings.chart.countAria'))}">${chartCountOptions(chartCount)}</select>
+          </label>
+          <button type="button" class="btn btn--ghost btn--sm rank-chart-export" data-rank-chart-export aria-label="${esc(
+            t('rankings.chart.exportAria')
+          )}" title="${esc(t('rankings.chart.exportAria'))}"><span data-export-label>${esc(t('rankings.chart.export'))}</span></button>
+        </div>
+      </div>
+      <div class="rank-chart-scroll"${chartGeo.width > availableWidth + 2 ? ' tabindex="0"' : ''} role="region" aria-label="${esc(
+        t('rankings.chart.scrollAria')
+      )}">
+        ${rankChartSvg(chartGeo, { metricName, sourceName: board.sourceName })}
+      </div>
+      <p class="rank-chart-note">${esc(
+        chartGeo.axis.truncated
+          ? t('rankings.chart.axisNote', { min: rankChartAxisMin(chartGeo) })
+          : t('rankings.chart.note', { n: intlNumber(chartGeo.bars.length), metric: metricName })
+      )}</p>
+    </div>`
+    : '';
   const rows = visibleEntries
     .map((entry) => {
       const rank = Number(entry.rank) || 1;
@@ -1374,6 +1472,7 @@ function rankingsBoardHtml(board, index, expanded = false, boards = []) {
         ${boardShareButton(board, entries, metricName)}
       </div>
     </header>
+    ${chartBlock}
     <div class="table-scroll">
       <table class="rank-table rank-table--full">
         <caption class="u-visually-hidden">${esc(boardName(board))} · ${esc(t('rankings.entryCount', { n: intlNumber(entries.length) }))}</caption>
