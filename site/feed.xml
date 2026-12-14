@@ -5,8 +5,8 @@
     <link>https://chengxi-z.github.io/llm-pulse/</link>
     <description>Tracking frontier LLMs: model catalog, vendor updates, public leaderboards, learning resources and AI projects. Refreshed by GitHub Actions; RSS / JSON Feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:45:50 GMT</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 11:45:50 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:41:57 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 17:41:57 GMT</pubDate>
     <generator>AI Pulse build-feed.mjs</generator>
     <atom:link href="https://chengxi-z.github.io/llm-pulse/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -15,26 +15,516 @@
       <link>https://chengxi-z.github.io/llm-pulse/</link>
     </image>
     <item>
-      <title>ollama/ollama released v0.40.22</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</link>
-      <guid isPermaLink="false">github-release-ollama-ollama-v0-40-22-rc0</guid>
-      <pubDate>Sat, 05 Dec 2026 16:41:42 GMT</pubDate>
-      <description>## What&apos;s Changed * renderers: advertise only Qwen4&apos;s reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20… — Source: GitHub Releases</description>
-      <category>ollama</category>
-      <category>GitHub Release</category>
-      <category>Open source</category>
-      <source url="https://github.com/ollama/ollama/releases">GitHub Releases</source>
-    </item>
-    <item>
-      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-      <guid isPermaLink="false">rss-953b4570</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
-      <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. — Source: OpenAI Blog</description>
+      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+      <link>https://openai.com/index/norad-tracks-santa-2026</link>
+      <guid isPermaLink="false">rss-3558f4dd</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story. — Source: OpenAI Blog</description>
       <category>OpenAI</category>
       <category>Official blog</category>
       <category>Model release</category>
       <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>DeepSeek official update (2026-12-14): DeepSeek-V4.1-Flash-1214 Update</title>
+      <link>https://api-docs.deepseek.com/updates#2026-12-14</link>
+      <guid isPermaLink="false">release-deepseek-2026-12-14-f5aab3d0</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>DeepSeek Change Log 2026-12-14: DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App &amp; API. The API calling m… — Source: DeepSeek</description>
+      <category>DeepSeek</category>
+      <category>Official update</category>
+      <category>Model release</category>
+      <source url="https://api-docs.deepseek.com/updates">DeepSeek</source>
+    </item>
+    <item>
+      <title>DeepSeek launches DeepSeek V4.1 Flash 1214 (1M context, $0.15/$0.6)</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+      <guid isPermaLink="false">release-deepseek-deepseek-v4-1-flash-1214</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>DeepSeek: DeepSeek V4.1 Flash 1214 is now on OpenRouter: 1M context, $0.15/$0.6 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
+      <category>DeepSeek</category>
+      <category>Long context</category>
+      <category>Multimodal</category>
+      <category>Reasoning</category>
+      <category>Open weights</category>
+      <source url="https://openrouter.ai/models">OpenRouter</source>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid isPermaLink="false">rss-b0cc563a</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+      <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. — Source: OpenAI Blog</description>
+      <category>OpenAI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/</link>
+      <guid isPermaLink="false">rss-6beab1d2</guid>
+      <pubDate>Fri, 11 Dec 2026 16:12:47 GMT</pubDate>
+      <description>Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&apos;s managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>huggingface/transformers released Patch release v5.27.1</title>
+      <link>https://github.com/huggingface/transformers/releases/tag/v5.27.1</link>
+      <guid isPermaLink="false">github-release-huggingface-transformers-v5-27-1</guid>
+      <pubDate>Fri, 11 Dec 2026 15:38:15 GMT</pubDate>
+      <description># Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates&apos; down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2&apos;s relat… — Source: GitHub Releases</description>
+      <category>transformers</category>
+      <category>GitHub Release</category>
+      <category>Open source</category>
+      <source url="https://github.com/huggingface/transformers/releases">GitHub Releases</source>
+    </item>
+    <item>
+      <title>Easing power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+      <guid isPermaLink="false">rss-71fc1b5d</guid>
+      <pubDate>Fri, 11 Dec 2026 14:59:34 GMT</pubDate>
+      <description>CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds. — Source: Google DeepMind</description>
+      <category>Google DeepMind</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>OpenAI launches GPT-6.3 Astra (1.1M context, $8/$40)</title>
+      <link>https://openrouter.ai/openai/gpt-6.3-astra</link>
+      <guid isPermaLink="false">release-openai-gpt-6-3-astra</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI: GPT-6.3 Astra is now on OpenRouter: 1.1M context, $8/$40 per 1M tokens, supports audio/reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
+      <category>OpenAI</category>
+      <category>Long context</category>
+      <category>Multimodal</category>
+      <category>Reasoning</category>
+      <source url="https://openrouter.ai/models">OpenRouter</source>
+    </item>
+    <item>
+      <title>OpenAI launches GPT-6.3 Astra (batch) (1.1M context, $4/$20)</title>
+      <link>https://openrouter.ai/openai/gpt-6.3-astra:batch</link>
+      <guid isPermaLink="false">release-openai-gpt-6-3-astra-batch</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI: GPT-6.3 Astra (batch) is now on OpenRouter: 1.1M context, $4/$20 per 1M tokens, supports audio/reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
+      <category>OpenAI</category>
+      <category>Long context</category>
+      <category>Multimodal</category>
+      <category>Reasoning</category>
+      <source url="https://openrouter.ai/models">OpenRouter</source>
+    </item>
+    <item>
+      <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid isPermaLink="false">rss-6b1ed245</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users. — Source: OpenAI Blog</description>
+      <category>OpenAI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">rss-b3f05cf3</guid>
+      <pubDate>Thu, 10 Dec 2026 22:29:27 GMT</pubDate>
+      <description>Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, a… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>Build conversational voice agents on WebRTC with Amazon IVS</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/</link>
+      <guid isPermaLink="false">rss-481d799f</guid>
+      <pubDate>Thu, 10 Dec 2026 21:29:28 GMT</pubDate>
+      <description>Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 So… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</link>
+      <guid isPermaLink="false">rss-b3a713d3</guid>
+      <pubDate>Thu, 10 Dec 2026 20:12:17 GMT</pubDate>
+      <description>Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user&apos;s context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory bef… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>Track agent failures with continuous insights in Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">rss-a3dbf648</guid>
+      <pubDate>Thu, 10 Dec 2026 19:11:01 GMT</pubDate>
+      <description>Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which p… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/</link>
+      <guid isPermaLink="false">rss-9646aadc</guid>
+      <pubDate>Thu, 10 Dec 2026 18:52:09 GMT</pubDate>
+      <description>Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lin… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>Accelerate data preparation with the Amazon SageMaker AI optimizer</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/</link>
+      <guid isPermaLink="false">rss-a2d09f0f</guid>
+      <pubDate>Thu, 10 Dec 2026 17:09:29 GMT</pubDate>
+      <description>Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>Accurate, robust transcription for real-world audio</title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+      <guid isPermaLink="false">rss-1b5e8c88</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:40 GMT</pubDate>
+      <description>Accurate, robust transcription for real-world audio — Source: Google DeepMind</description>
+      <category>Google DeepMind</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/</link>
+      <guid isPermaLink="false">rss-22a463a1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:02:23 GMT</pubDate>
+      <description>Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoint… — Source: AWS ML Blog</description>
+      <category>AWS ML</category>
+      <category>Official blog</category>
+      <category>Policy &amp; safety</category>
+      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+    </item>
+    <item>
+      <title>New updates to SynthID Detector</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
+      <guid isPermaLink="false">rss-2954b366</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what&apos;s new. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>Playground is expanding to more countries and languages around the world.</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
+      <guid isPermaLink="false">rss-5950ebc3</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what&apos;s new. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>Search Live adds new visual responses for your voice conversations.</title>
+      <link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
+      <guid isPermaLink="false">rss-c817f3ec</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google Search Live now delivers visual responses to support voice conversations. Get the details. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>Our work with the Farm Bureau to support U.S. farmers</title>
+      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</link>
+      <guid isPermaLink="false">rss-41ecd5b6</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Pricing</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>Investing in San Francisco</title>
+      <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+      <guid isPermaLink="false">rss-4b08c812</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <description>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground. — Source: OpenAI Blog</description>
+      <category>OpenAI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>Honoring human rights defenders</title>
+      <link>https://openai.com/index/honoring-human-rights-defenders</link>
+      <guid isPermaLink="false">rss-7a8be642</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns. — Source: OpenAI Blog</description>
+      <category>OpenAI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="false">rss-f61fea06</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 GMT</pubDate>
+      <description>AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species. — Source: Google DeepMind</description>
+      <category>Google DeepMind</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>Additional privacy information for Australian users</title>
+      <link>https://openai.com/policies/au-privacy-information</link>
+      <guid isPermaLink="false">rss-de9eb563</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users. — Source: OpenAI Blog</description>
+      <category>OpenAI</category>
+      <category>Official blog</category>
+      <category>Policy &amp; safety</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>Reconstructing molecular structures with AI</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <guid isPermaLink="false">rss-c4fe19ed</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures. — Source: OpenAI Blog</description>
+      <category>OpenAI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>Reasoning system guides LLMs to choose the best problem-solving strategy</title>
+      <link>https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210</link>
+      <guid isPermaLink="false">rss-7fd515ab</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:00 GMT</pubDate>
+      <description>A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>Try your Google AI Ultra plan in eligible coding agents</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
+      <guid isPermaLink="false">rss-656be74c</guid>
+      <pubDate>Wed, 09 Dec 2026 22:30:00 GMT</pubDate>
+      <description>Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>Tackling society’s biggest challenges with interdisciplinary expertise</title>
+      <link>https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209</link>
+      <guid isPermaLink="false">rss-cbd11a07</guid>
+      <pubDate>Wed, 09 Dec 2026 22:15:00 GMT</pubDate>
+      <description>At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Research</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>Data centers can produce pollution that is detectable from space, MIT study finds</title>
+      <link>https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</link>
+      <guid isPermaLink="false">rss-1a52aeef</guid>
+      <pubDate>Wed, 09 Dec 2026 19:20:00 GMT</pubDate>
+      <description>Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Research</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <guid isPermaLink="false">rss-646ea24f</guid>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm. — Source: OpenAI Blog</description>
+      <category>OpenAI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
+    </item>
+    <item>
+      <title>We’re co-designing an AI research assistant for policymakers.</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
+      <guid isPermaLink="false">rss-9541d7be</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Research</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>An AI sensor can tell from thin air when someone is taking an antidepressant</title>
+      <link>https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209</link>
+      <guid isPermaLink="false">rss-f68cbf2d</guid>
+      <pubDate>Wed, 09 Dec 2026 16:25:00 GMT</pubDate>
+      <description>An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
+      <link>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</link>
+      <guid isPermaLink="false">rss-9a55db3e</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
+      <description>The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>A better way to identify unknown molecules</title>
+      <link>https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209</link>
+      <guid isPermaLink="false">rss-fbee943c</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+      <description>The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>Designing deep-learning models that require less memory and power when deployed</title>
+      <link>https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209</link>
+      <guid isPermaLink="false">rss-3d70fe9d</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate>
+      <description>With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics</title>
+      <link>https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208</link>
+      <guid isPermaLink="false">rss-d94e2764</guid>
+      <pubDate>Tue, 08 Dec 2026 21:50:00 GMT</pubDate>
+      <description>The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation. — Source: MIT News AI</description>
+      <category>MIT</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
+    </item>
+    <item>
+      <title>Create and edit images in Search with Nano Banana 3, our best image model yet.</title>
+      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
+      <guid isPermaLink="false">rss-98386d90</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what&apos;s new. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
+      <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
+      <guid isPermaLink="false">rss-b76929e5</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details. — Source: Google AI Blog</description>
+      <category>Google AI</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
+    </item>
+    <item>
+      <title>Nano Banana 3 brings precise creative control to your images</title>
+      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
+      <guid isPermaLink="false">rss-c288e491</guid>
+      <pubDate>Tue, 08 Dec 2026 14:20:38 GMT</pubDate>
+      <description>Nano Banana 3 brings precise creative control to your images — Source: Google DeepMind</description>
+      <category>Google DeepMind</category>
+      <category>Official blog</category>
+      <category>Model release</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+    </item>
+    <item>
+      <title>vllm-project/vllm released v0.35.0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0</link>
+      <guid isPermaLink="false">github-release-vllm-project-vllm-v0-35-0</guid>
+      <pubDate>Tue, 08 Dec 2026 11:07:57 GMT</pubDate>
+      <description># v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and… — Source: GitHub Releases</description>
+      <category>vllm</category>
+      <category>GitHub Release</category>
+      <category>Open source</category>
+      <source url="https://github.com/vllm-project/vllm/releases">GitHub Releases</source>
+    </item>
+    <item>
+      <title>Google launches Nano Banana 3 (131K context, $1.5/$7.5)</title>
+      <link>https://openrouter.ai/google/gemini-nano-banana-3</link>
+      <guid isPermaLink="false">release-google-gemini-nano-banana-3</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google: Nano Banana 3 is now on OpenRouter: 131K context, $1.5/$7.5 per 1M tokens, supports reasoning/tool-calling/vision. — Source: OpenRouter</description>
+      <category>Google</category>
+      <category>Multimodal</category>
+      <category>Reasoning</category>
+      <source url="https://openrouter.ai/models">OpenRouter</source>
+    </item>
+    <item>
+      <title>Meta launches Muse Ember 1.1 (free) (1M context, free/free)</title>
+      <link>https://openrouter.ai/meta/muse-ember-1.1:free</link>
+      <guid isPermaLink="false">release-meta-muse-ember-1-1-free</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Meta: Muse Ember 1.1 (free) is now on OpenRouter: 1M context, free/free per 1M tokens, supports audio/reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
+      <category>Meta</category>
+      <category>Long context</category>
+      <category>Multimodal</category>
+      <category>Reasoning</category>
+      <category>Free</category>
+      <source url="https://openrouter.ai/models">OpenRouter</source>
+    </item>
+    <item>
+      <title>huggingface/transformers released Release v5.27.0</title>
+      <link>https://github.com/huggingface/transformers/releases/tag/v5.27.0</link>
+      <guid isPermaLink="false">github-release-huggingface-transformers-v5-27-0</guid>
+      <pubDate>Mon, 07 Dec 2026 17:05:26 GMT</pubDate>
+      <description># Release v5.27.0 ## New Model additions ### Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B &quot;nano&quot; versio… — Source: GitHub Releases</description>
+      <category>transformers</category>
+      <category>GitHub Release</category>
+      <category>Open source</category>
+      <source url="https://github.com/huggingface/transformers/releases">GitHub Releases</source>
+    </item>
+    <item>
+      <title>ollama/ollama released v0.40.22</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22</link>
+      <guid isPermaLink="false">github-release-ollama-ollama-v0-40-22</guid>
+      <pubDate>Sat, 05 Dec 2026 16:41:42 GMT</pubDate>
+      <description>## Conversation paging Ollama&apos;s MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from th… — Source: GitHub Releases</description>
+      <category>ollama</category>
+      <category>GitHub Release</category>
+      <category>Open source</category>
+      <source url="https://github.com/ollama/ollama/releases">GitHub Releases</source>
     </item>
     <item>
       <title>Fantastic ML Discoveries and Where to Find Them</title>
@@ -46,28 +536,6 @@
       <category>Official blog</category>
       <category>Model release</category>
       <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley BAIR</source>
-    </item>
-    <item>
-      <title>Expanding AI access for California’s public servants</title>
-      <link>https://openai.com/index/expanding-ai-access-california-government</link>
-      <guid isPermaLink="false">rss-4a52621e</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote. — Source: OpenAI Blog</description>
-      <category>OpenAI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
-    </item>
-    <item>
-      <title>Monitor AWS Quick and Kiro usage and adoption across your organization</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</link>
-      <guid isPermaLink="false">rss-7458c188</guid>
-      <pubDate>Fri, 04 Dec 2026 15:47:36 GMT</pubDate>
-      <description>AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them,… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
     </item>
     <item>
       <title>BAIR at NeurIPS 2026</title>
@@ -103,11 +571,11 @@
       <source url="https://github.com/huggingface/transformers/releases">GitHub Releases</source>
     </item>
     <item>
-      <title>Qwen launches Qwen4 35B A3B (1M context, $0.06/$0.36)</title>
+      <title>Qwen launches Qwen4 35B A3B (1M context, $0.024/$0.144)</title>
       <link>https://openrouter.ai/qwen/qwen4-35b-a3b</link>
       <guid isPermaLink="false">release-qwen-qwen4-35b-a3b</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Qwen: Qwen4 35B A3B is now on OpenRouter: 1M context, $0.06/$0.36 per 1M tokens, supports reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
+      <description>Qwen: Qwen4 35B A3B is now on OpenRouter: 1M context, $0.024/$0.144 per 1M tokens, supports reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
       <category>Qwen</category>
       <category>Long context</category>
       <category>Multimodal</category>
@@ -116,105 +584,17 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
-      <title>Stealth launches Tinsel Alpha (1M context, free/free)</title>
-      <link>https://openrouter.ai/stealth/tinsel-alpha</link>
-      <guid isPermaLink="false">release-stealth-tinsel-alpha</guid>
+      <title>Qwen launches Qwen4 35B A3B (TEE) (1M context, $0.029/$0.175)</title>
+      <link>https://openrouter.ai/qwen/qwen4-35b-a3b:tee</link>
+      <guid isPermaLink="false">release-qwen-qwen4-35b-a3b-tee</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Tinsel Alpha is now on OpenRouter: 1M context, free/free per 1M tokens, supports audio/reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
-      <category>Stealth</category>
+      <description>Qwen: Qwen4 35B A3B (TEE) is now on OpenRouter: 1M context, $0.029/$0.175 per 1M tokens, supports reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
+      <category>Qwen</category>
       <category>Long context</category>
       <category>Multimodal</category>
       <category>Reasoning</category>
-      <category>Free</category>
+      <category>Open weights</category>
       <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>Sierra completes 3 months of work in 2 days with Codex</title>
-      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-      <guid isPermaLink="false">rss-c24530e3</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more. — Source: OpenAI Blog</description>
-      <category>OpenAI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
-    </item>
-    <item>
-      <title>Could AI be used to predict pregnancy complications?</title>
-      <link>https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</link>
-      <guid isPermaLink="false">rss-dadc16b6</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
-      <description>Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
-    </item>
-    <item>
-      <title>Seeing the future with enterprise AI</title>
-      <link>https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203</link>
-      <guid isPermaLink="false">rss-9cc2b1de</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:00 GMT</pubDate>
-      <description>For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
-    </item>
-    <item>
-      <title>Introducing mid-conversation instructions in the Gemini API</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-      <guid isPermaLink="false">rss-c67ea9cb</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <description>Update system instructions and tools mid-conversation while preserving your prompt cache. — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
-      <title>The latest AI news we announced in November 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
-      <guid isPermaLink="false">rss-530342f9</guid>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
-      <description>Here are Google’s latest AI updates from November 2026 — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
-      <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-      <link>https://openai.com/business/customer-stories/intuit</link>
-      <guid isPermaLink="false">rss-07c42129</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. — Source: OpenAI Blog</description>
-      <category>OpenAI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
-    </item>
-    <item>
-      <title>3 Gemini holiday trends — and prompts to try</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
-      <guid isPermaLink="false">rss-300b304c</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
-      <description>See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try. — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
-      <title>How we measure alignment</title>
-      <link>https://openai.com/index/how-we-measure-alignment</link>
-      <guid isPermaLink="false">rss-3d94c5d9</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. — Source: OpenAI Blog</description>
-      <category>OpenAI</category>
-      <category>Official blog</category>
-      <category>Policy &amp; safety</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
     </item>
     <item>
       <title>Delete the Paper, Beat the Authors: Introducing FrontierCS 2</title>
@@ -228,17 +608,6 @@
       <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley BAIR</source>
     </item>
     <item>
-      <title>Pillsbury is rethinking access to its collective legal knowledge</title>
-      <link>https://openai.com/business/customer-stories/pillsbury</link>
-      <guid isPermaLink="false">rss-bee49148</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. — Source: OpenAI Blog</description>
-      <category>OpenAI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
-    </item>
-    <item>
       <title>MiniMax launches MiniMax M4 (1M context, $0.8/$3.1)</title>
       <link>https://openrouter.ai/minimax/minimax-m4</link>
       <guid isPermaLink="false">release-minimax-minimax-m4</guid>
@@ -249,39 +618,6 @@
       <category>Multimodal</category>
       <category>Reasoning</category>
       <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>How Leave a Nest’s CIO caught an outdated slide with his dot</title>
-      <link>https://openai.com/business/customer-stories/leave-a-nest</link>
-      <guid isPermaLink="false">rss-0488979a</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
-      <description>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack. — Source: OpenAI Blog</description>
-      <category>OpenAI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
-    </item>
-    <item>
-      <title>The demand for frontier intelligence</title>
-      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-      <guid isPermaLink="false">rss-050d1b78</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
-      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities. — Source: OpenAI Blog</description>
-      <category>OpenAI</category>
-      <category>Official blog</category>
-      <category>Research</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI Blog</source>
-    </item>
-    <item>
-      <title>huggingface/transformers released Patch release v5.25.1</title>
-      <link>https://github.com/huggingface/transformers/releases/tag/v5.25.1</link>
-      <guid isPermaLink="false">github-release-huggingface-transformers-v5-25-1</guid>
-      <pubDate>Wed, 02 Dec 2026 17:30:34 GMT</pubDate>
-      <description># Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo - Fix Gemma 4 per-l… — Source: GitHub Releases</description>
-      <category>transformers</category>
-      <category>GitHub Release</category>
-      <category>Open source</category>
-      <source url="https://github.com/huggingface/transformers/releases">GitHub Releases</source>
     </item>
     <item>
       <title>How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference</title>
@@ -333,39 +669,6 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
-      <title>Children, AI, and chatbots</title>
-      <link>https://news.mit.edu/2026/children-ai-and-chatbots-1201</link>
-      <guid isPermaLink="false">rss-8831baf7</guid>
-      <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-      <description>During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
-    </item>
-    <item>
-      <title>A new form of memory helps robots learn complex skills</title>
-      <link>https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201</link>
-      <guid isPermaLink="false">rss-0839613f</guid>
-      <pubDate>Tue, 01 Dec 2026 21:35:00 GMT</pubDate>
-      <description>The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
-    </item>
-    <item>
-      <title>huggingface/transformers released Release v5.25.0</title>
-      <link>https://github.com/huggingface/transformers/releases/tag/v5.25.0</link>
-      <guid isPermaLink="false">github-release-huggingface-transformers-v5-25-0</guid>
-      <pubDate>Tue, 01 Dec 2026 18:05:19 GMT</pubDate>
-      <description># Release v5.25.0 ## New Model additions ### Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo… — Source: GitHub Releases</description>
-      <category>transformers</category>
-      <category>GitHub Release</category>
-      <category>Open source</category>
-      <source url="https://github.com/huggingface/transformers/releases">GitHub Releases</source>
-    </item>
-    <item>
       <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
       <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
       <guid isPermaLink="false">rss-42bab8ea</guid>
@@ -400,6 +703,18 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
+      <title>Amazon launches Amazon Ergo (TEE) (1M context, $0.637/$1.99)</title>
+      <link>https://openrouter.ai/amazon/ergo-1.0:tee</link>
+      <guid isPermaLink="false">release-amazon-ergo-1-0-tee</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Amazon Ergo (TEE) is now on OpenRouter: 1M context, $0.637/$1.99 per 1M tokens, supports reasoning/structured-output/tool-calling. — Source: OpenRouter</description>
+      <category>Amazon</category>
+      <category>Long context</category>
+      <category>Reasoning</category>
+      <category>Open weights</category>
+      <source url="https://openrouter.ai/models">OpenRouter</source>
+    </item>
+    <item>
       <title>ScaleDown launches Toolcall (free) (1M context, free/free)</title>
       <link>https://openrouter.ai/scaledown/toolcall:free</link>
       <guid isPermaLink="false">release-scaledown-toolcall-free</guid>
@@ -409,61 +724,6 @@
       <category>Long context</category>
       <category>Free</category>
       <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”</title>
-      <link>https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130</link>
-      <guid isPermaLink="false">rss-fe8f31ac</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:00 GMT</pubDate>
-      <description>The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
-    </item>
-    <item>
-      <title>Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/</link>
-      <guid isPermaLink="false">rss-c2ce0169</guid>
-      <pubDate>Mon, 30 Nov 2026 18:55:54 GMT</pubDate>
-      <description>In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Policy &amp; safety</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
-    </item>
-    <item>
-      <title>How agents are reshaping software engineering</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
-      <guid isPermaLink="false">rss-e443a1f8</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
-      <description>Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering. — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
-      <title>We&apos;re rolling out a new model training control for Search Services History.</title>
-      <link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
-      <guid isPermaLink="false">rss-fe0136cc</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-      <description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
-      <title>A new model helps AI and humans team up effectively</title>
-      <link>https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130</link>
-      <guid isPermaLink="false">rss-2b0a1187</guid>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 GMT</pubDate>
-      <description>MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
     </item>
     <item>
       <title>Google launches Gemini Carbon Latest (1M context, $4/$20)</title>
@@ -502,11 +762,11 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
-      <title>MoonshotAI launches Kimi Pro Latest (1M context, $0.24/$8.15)</title>
+      <title>MoonshotAI launches Kimi Pro Latest (1M context, $0.21/$8.1)</title>
       <link>https://openrouter.ai/~moonshotai/kimi-pro-latest</link>
       <guid isPermaLink="false">release-moonshotai-kimi-pro-latest</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>MoonshotAI: Kimi Pro Latest is now on OpenRouter: 1M context, $0.24/$8.15 per 1M tokens, supports reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
+      <description>MoonshotAI: Kimi Pro Latest is now on OpenRouter: 1M context, $0.21/$8.1 per 1M tokens, supports reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
       <category>MoonshotAI</category>
       <category>Long context</category>
       <category>Multimodal</category>
@@ -563,28 +823,6 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
-      <title>Agentic system personalizes physical controls to help users “DJ their art”</title>
-      <link>https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124</link>
-      <guid isPermaLink="false">rss-a5a30ae5</guid>
-      <pubDate>Tue, 24 Nov 2026 19:30:00 GMT</pubDate>
-      <description>“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
-    </item>
-    <item>
-      <title>How Gemini is changing the game for Golden State&apos;s organization and fans.</title>
-      <link>https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/</link>
-      <guid isPermaLink="false">rss-69362ff5</guid>
-      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news. — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
       <title>From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</title>
       <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
       <guid isPermaLink="false">rss-7b6bd83d</guid>
@@ -594,17 +832,6 @@
       <category>Official blog</category>
       <category>Model release</category>
       <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/</link>
-      <guid isPermaLink="false">rss-e27420aa</guid>
-      <pubDate>Tue, 24 Nov 2026 05:01:14 GMT</pubDate>
-      <description>Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic&apos;s Enterprise Frontier Safeguards (EFS) and Enterprise… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
     </item>
     <item>
       <title>Upstage launches Solar Mini 4.5 (524K context, $0.01/$0.04)</title>
@@ -629,28 +856,6 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
-      <title>Many languages, one common neural code</title>
-      <link>https://news.mit.edu/2026/many-languages-one-common-neural-code-1123</link>
-      <guid isPermaLink="false">rss-6344e18d</guid>
-      <pubDate>Mon, 23 Nov 2026 21:15:00 GMT</pubDate>
-      <description>Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way. — Source: MIT News AI</description>
-      <category>MIT</category>
-      <category>Official blog</category>
-      <category>Research</category>
-      <source url="https://news.mit.edu/rss/topic/artificial-intelligence2">MIT News AI</source>
-    </item>
-    <item>
-      <title>A more tailored Google Search that’s uniquely yours</title>
-      <link>https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/</link>
-      <guid isPermaLink="false">rss-fb4cb81b</guid>
-      <pubDate>Mon, 23 Nov 2026 17:00:00 GMT</pubDate>
-      <description>Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode. — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
       <title>Finding faster quantum algorithms with agents and formal verification</title>
       <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
       <guid isPermaLink="false">rss-7e6897b0</guid>
@@ -666,46 +871,13 @@
       <link>https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd</link>
       <guid isPermaLink="false">release-xiaomi-mimo-v2-6-flash-mopd</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Xiaomi: MiMo-V2.6-Flash-MOPD is now on OpenRouter: 1M context, $0.5/$1 per 1M tokens, supports audio/reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
+      <description>Xiaomi: MiMo-V2.6-Flash-MOPD is now on OpenRouter: 1M context, $0.5/$1 per 1M tokens, supports audio/reasoning/tool-calling/video/vision. — Source: OpenRouter</description>
       <category>Xiaomi</category>
       <category>Long context</category>
       <category>Multimodal</category>
       <category>Reasoning</category>
       <category>Open weights</category>
       <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>Meta ads is now available in AWS Quick</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/</link>
-      <guid isPermaLink="false">rss-79f340e3</guid>
-      <pubDate>Sun, 22 Nov 2026 01:59:13 GMT</pubDate>
-      <description>AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and thir… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
-    </item>
-    <item>
-      <title>New in AWS Quick: More capable flows, an updated web experience, and agents that work together</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/</link>
-      <guid isPermaLink="false">rss-4b6701a4</guid>
-      <pubDate>Sat, 21 Nov 2026 01:06:42 GMT</pubDate>
-      <description>AWS Quick is the AI workspace built only for work. Today we&apos;re releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multip… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
-    </item>
-    <item>
-      <title>Cut self-hosted LLM cost and latency with the distributed KV caching agent skill</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/</link>
-      <guid isPermaLink="false">rss-fd28edb6</guid>
-      <pubDate>Sat, 21 Nov 2026 00:14:26 GMT</pubDate>
-      <description>Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distri… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Pricing</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
     </item>
     <item>
       <title>RadixArk launches DaisyRose 27B (262K context, $0.15/$1.88)</title>
@@ -721,11 +893,11 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
-      <title>Thinking Machines launches Inkling 2 Mini (1M context, $0.06/$0.24)</title>
+      <title>Thinking Machines launches Inkling 2 Mini (1M context, $0.075/$0.3)</title>
       <link>https://openrouter.ai/thinkingmachines/inkling-2-mini</link>
       <guid isPermaLink="false">release-thinkingmachines-inkling-2-mini</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Thinking Machines: Inkling 2 Mini is now on OpenRouter: 1M context, $0.06/$0.24 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
+      <description>Thinking Machines: Inkling 2 Mini is now on OpenRouter: 1M context, $0.075/$0.3 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
       <category>Thinking Machines</category>
       <category>Long context</category>
       <category>Multimodal</category>
@@ -734,26 +906,17 @@
       <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
-      <title>Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/</link>
-      <guid isPermaLink="false">rss-43d370ad</guid>
-      <pubDate>Fri, 20 Nov 2026 23:07:03 GMT</pubDate>
-      <description>Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running on Slurm cluster nodes. This post explains how the e… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
-    </item>
-    <item>
-      <title>Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/</link>
-      <guid isPermaLink="false">rss-e3e9d2e5</guid>
-      <pubDate>Fri, 20 Nov 2026 22:35:24 GMT</pubDate>
-      <description>Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or across Regions. It picks the best cluster, fails over automatically, and… — Source: AWS ML Blog</description>
-      <category>AWS ML</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://aws.amazon.com/blogs/machine-learning/feed/">AWS ML Blog</source>
+      <title>Thinking Machines launches Inkling 2 Mini (TEE) (262K context, $0.024/$0.097)</title>
+      <link>https://openrouter.ai/thinkingmachines/inkling-2-mini:tee</link>
+      <guid isPermaLink="false">release-thinkingmachines-inkling-2-mini-tee</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Thinking Machines: Inkling 2 Mini (TEE) is now on OpenRouter: 262K context, $0.024/$0.097 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
+      <category>Thinking Machines</category>
+      <category>Long context</category>
+      <category>Multimodal</category>
+      <category>Reasoning</category>
+      <category>Open weights</category>
+      <source url="https://openrouter.ai/models">OpenRouter</source>
     </item>
     <item>
       <title>Mistral launches Pixtral Large 2502 (128K context, $2/$6)</title>
@@ -764,50 +927,6 @@
       <category>Mistral</category>
       <category>Multimodal</category>
       <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>Introducing Tool Retrieval in the Gemini API</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/</link>
-      <guid isPermaLink="false">rss-58131ea1</guid>
-      <pubDate>Thu, 19 Nov 2026 18:00:00 GMT</pubDate>
-      <description>Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API. — Source: Google AI Blog</description>
-      <category>Google AI</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://blog.google/technology/ai/rss/">Google AI Blog</source>
-    </item>
-    <item>
-      <title>Introducing Gemini 4 Neon</title>
-      <link>https://deepmind.google/blog/introducing-gemini-4-neon/</link>
-      <guid isPermaLink="false">rss-613708bc</guid>
-      <pubDate>Wed, 18 Nov 2026 21:35:43 GMT</pubDate>
-      <description>Introducing Gemini 4 Neon — Source: Google DeepMind</description>
-      <category>Google DeepMind</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Introducing Gemini 4 Live &amp; Gemini 4 Live Translate</title>
-      <link>https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/</link>
-      <guid isPermaLink="false">rss-b869c9f1</guid>
-      <pubDate>Wed, 18 Nov 2026 21:35:43 GMT</pubDate>
-      <description>Introducing Gemini 4 Live &amp; Gemini 4 Live Translate — Source: Google DeepMind</description>
-      <category>Google DeepMind</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Genie 4 is now available</title>
-      <link>https://deepmind.google/blog/genie-4-is-now-available/</link>
-      <guid isPermaLink="false">rss-6c2b80d1</guid>
-      <pubDate>Wed, 18 Nov 2026 18:13:42 GMT</pubDate>
-      <description>Genie 4 is now available — Source: Google DeepMind</description>
-      <category>Google DeepMind</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
     </item>
     <item>
       <title>Google launches Gemini 4 Neon (1M context, $3/$15)</title>
@@ -828,90 +947,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <description>Google: Gemini 4 Neon (batch) is now on OpenRouter: 1M context, $1.5/$7.5 per 1M tokens, supports audio/reasoning/structured-output/tool-calling/video/vision. — Source: OpenRouter</description>
       <category>Google</category>
-      <category>Long context</category>
-      <category>Multimodal</category>
-      <category>Reasoning</category>
-      <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Astra (1.1M context, $8/$40)</title>
-      <link>https://openrouter.ai/openai/gpt-6.2-astra</link>
-      <guid isPermaLink="false">release-openai-gpt-6-2-astra</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI: GPT-6.2 Astra is now on OpenRouter: 1.1M context, $8/$40 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
-      <category>OpenAI</category>
-      <category>Long context</category>
-      <category>Multimodal</category>
-      <category>Reasoning</category>
-      <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Astra (batch) (1.1M context, $4/$20)</title>
-      <link>https://openrouter.ai/openai/gpt-6.2-astra:batch</link>
-      <guid isPermaLink="false">release-openai-gpt-6-2-astra-batch</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI: GPT-6.2 Astra (batch) is now on OpenRouter: 1.1M context, $4/$20 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
-      <category>OpenAI</category>
-      <category>Long context</category>
-      <category>Multimodal</category>
-      <category>Reasoning</category>
-      <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Astra Pro (1.1M context, $8/$40)</title>
-      <link>https://openrouter.ai/openai/gpt-6.2-astra-pro</link>
-      <guid isPermaLink="false">release-openai-gpt-6-2-astra-pro</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI: GPT-6.2 Astra Pro is now on OpenRouter: 1.1M context, $8/$40 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
-      <category>OpenAI</category>
-      <category>Long context</category>
-      <category>Multimodal</category>
-      <category>Reasoning</category>
-      <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Astra Pro (batch) (1.1M context, $4/$20)</title>
-      <link>https://openrouter.ai/openai/gpt-6.2-astra-pro:batch</link>
-      <guid isPermaLink="false">release-openai-gpt-6-2-astra-pro-batch</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI: GPT-6.2 Astra Pro (batch) is now on OpenRouter: 1.1M context, $4/$20 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
-      <category>OpenAI</category>
-      <category>Long context</category>
-      <category>Multimodal</category>
-      <category>Reasoning</category>
-      <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Sol (1.1M context, $2/$10)</title>
-      <link>https://openrouter.ai/openai/gpt-6.2-sol</link>
-      <guid isPermaLink="false">release-openai-gpt-6-2-sol</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI: GPT-6.2 Sol is now on OpenRouter: 1.1M context, $2/$10 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
-      <category>OpenAI</category>
-      <category>Long context</category>
-      <category>Multimodal</category>
-      <category>Reasoning</category>
-      <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Sol Pro (1.1M context, $2/$10)</title>
-      <link>https://openrouter.ai/openai/gpt-6.2-sol-pro</link>
-      <guid isPermaLink="false">release-openai-gpt-6-2-sol-pro</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI: GPT-6.2 Sol Pro is now on OpenRouter: 1.1M context, $2/$10 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
-      <category>OpenAI</category>
-      <category>Long context</category>
-      <category>Multimodal</category>
-      <category>Reasoning</category>
-      <source url="https://openrouter.ai/models">OpenRouter</source>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Sol Pro (batch) (1.1M context, $1/$5)</title>
-      <link>https://openrouter.ai/openai/gpt-6.2-sol-pro:batch</link>
-      <guid isPermaLink="false">release-openai-gpt-6-2-sol-pro-batch</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI: GPT-6.2 Sol Pro (batch) is now on OpenRouter: 1.1M context, $1/$5 per 1M tokens, supports reasoning/structured-output/tool-calling/vision. — Source: OpenRouter</description>
-      <category>OpenAI</category>
       <category>Long context</category>
       <category>Multimodal</category>
       <category>Reasoning</category>
@@ -940,17 +975,6 @@
       <source url="https://api-docs.deepseek.com/updates">DeepSeek</source>
     </item>
     <item>
-      <title>Introducing Gemini 4 Hydrogen</title>
-      <link>https://deepmind.google/blog/introducing-gemini-4-hydrogen/</link>
-      <guid isPermaLink="false">rss-92e11c78</guid>
-      <pubDate>Thu, 12 Nov 2026 18:00:50 GMT</pubDate>
-      <description>Introducing Gemini 4 Hydrogen — Source: Google DeepMind</description>
-      <category>Google DeepMind</category>
-      <category>Official blog</category>
-      <category>Model release</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-    </item>
-    <item>
       <title>BAIR at CoRL 2026</title>
       <link>https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/</link>
       <guid isPermaLink="false">rss-67cb8572</guid>
@@ -967,17 +991,6 @@
       <guid isPermaLink="false">github-release-vllm-project-vllm-v0-33-0rc3</guid>
       <pubDate>Mon, 02 Nov 2026 10:10:05 GMT</pubDate>
       <description># v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursiv… — Source: GitHub Releases</description>
-      <category>vllm</category>
-      <category>GitHub Release</category>
-      <category>Open source</category>
-      <source url="https://github.com/vllm-project/vllm/releases">GitHub Releases</source>
-    </item>
-    <item>
-      <title>vllm-project/vllm released v0.32.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.32.0</link>
-      <guid isPermaLink="false">github-release-vllm-project-vllm-v0-32-0</guid>
-      <pubDate>Sun, 18 Oct 2026 06:50:48 GMT</pubDate>
-      <description># v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structur… — Source: GitHub Releases</description>
       <category>vllm</category>
       <category>GitHub Release</category>
       <category>Open source</category>
@@ -1044,17 +1057,6 @@
       <guid isPermaLink="false">release-deepseek-2026-07-31-c99ac55c</guid>
       <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
       <description>DeepSeek Change Log 2026-07-31: The official release of the DeepSeek-V4-Flash API is now in public beta. The API calling method remains unchanged — simply set the model name to deepseek-v4-flash to use the latest version. Significantly enh… — Source: DeepSeek</description>
-      <category>DeepSeek</category>
-      <category>Official update</category>
-      <category>Model release</category>
-      <source url="https://api-docs.deepseek.com/updates">DeepSeek</source>
-    </item>
-    <item>
-      <title>DeepSeek official update (2026-04-24): DeepSeek-V4</title>
-      <link>https://api-docs.deepseek.com/updates#2026-04-24</link>
-      <guid isPermaLink="false">release-deepseek-2026-04-24-a1208998</guid>
-      <pubDate>Fri, 24 Apr 2026 00:00:00 GMT</pubDate>
-      <description>DeepSeek Change Log 2026-04-24: The DeepSeek API now supports V4-Pro and V4-Flash, available via both the OpenAI ChatCompletions interface and the Anthropic interface. To access the new models, the base_url remains unchanged, and the model… — Source: DeepSeek</description>
       <category>DeepSeek</category>
       <category>Official update</category>
       <category>Model release</category>
