@@ -1,72 +1,72 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:41:57.030Z",
+  "generatedAt": "2026-12-21T09:11:00.652Z",
   "source": "openrouter-rankings",
   "sourceLabel": "OpenRouter token volume",
   "granularity": "week",
   "weeks": [
     {
-      "weekStart": "2026-09-28",
-      "tokens": 151488761350276,
-      "complete": true
-    },
-    {
       "weekStart": "2026-10-05",
-      "tokens": 149575189511345,
+      "tokens": 147291297538130,
       "complete": true
     },
     {
       "weekStart": "2026-10-12",
-      "tokens": 136153689923777,
+      "tokens": 132870145526569,
       "complete": true
     },
     {
       "weekStart": "2026-10-19",
-      "tokens": 171379727698411,
+      "tokens": 168599308313034,
       "complete": true
     },
     {
       "weekStart": "2026-10-26",
-      "tokens": 177621100910908,
+      "tokens": 175015564844824,
       "complete": true
     },
     {
       "weekStart": "2026-11-02",
-      "tokens": 185073068365017,
+      "tokens": 182260965067477,
       "complete": true
     },
     {
       "weekStart": "2026-11-09",
-      "tokens": 183448902913042,
+      "tokens": 180441318294699,
       "complete": true
     },
     {
       "weekStart": "2026-11-16",
-      "tokens": 212825894714467,
+      "tokens": 209669130499371,
       "complete": true
     },
     {
       "weekStart": "2026-11-23",
-      "tokens": 252183869884236,
+      "tokens": 248699863702368,
       "complete": true
     },
     {
       "weekStart": "2026-11-30",
-      "tokens": 234735572086484,
+      "tokens": 231316860977529,
       "complete": true
     },
     {
       "weekStart": "2026-12-07",
-      "tokens": 250018651245405,
+      "tokens": 246803239292237,
       "complete": true
     },
     {
       "weekStart": "2026-12-14",
-      "tokens": 26983190486315,
+      "tokens": 307809651749749,
+      "complete": true
+    },
+    {
+      "weekStart": "2026-12-21",
+      "tokens": 10584157462249,
       "complete": false
     }
   ],
-  "monthlyTokens": 949763987930592,
+  "monthlyTokens": 1034629615721883,
   "monthlyDays": 28,
   "note": "OpenRouter public rankings chart: weekly tokens processed across its API. The in-progress week is flagged complete=false and excluded from totals."
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:41:57.030Z",
+  "generatedAt": "2026-12-21T09:11:00.652Z",
   "source": "curated+github",
   "items": [
     {
@@ -21,8 +21,8 @@
       "highlightEn": "The simplest way to run models locally",
       "sourceType": "community",
       "license": "MIT",
-      "stars": 190220,
-      "updatedAt": "2026-12-13T19:51:45.000Z",
+      "stars": 190912,
+      "updatedAt": "2026-12-21T08:58:51.000Z",
       "why": "离线/隐私场景的 AI 助手底座。",
       "whyEn": "A foundation for offline and privacy-first AI assistants."
     },
@@ -44,8 +44,8 @@
       "highlightEn": "The backbone of the open-model ecosystem",
       "sourceType": "community",
       "license": "Apache-2.0",
-      "stars": 169813,
-      "updatedAt": "2026-12-14T17:12:25.000Z",
+      "stars": 170079,
+      "updatedAt": "2026-12-21T01:06:30.000Z",
       "why": "理解模型接口与生态标准。",
       "whyEn": "Understand model interfaces and ecosystem standards."
     },
@@ -67,8 +67,8 @@
       "highlightEn": "Build production AI apps with low code",
       "sourceType": "community",
       "license": null,
-      "stars": 163056,
-      "updatedAt": "2026-12-14T15:43:56.000Z",
+      "stars": 163440,
+      "updatedAt": "2026-12-21T09:10:43.000Z",
       "why": "企业级 AI 应用编排的最佳开源参考。",
       "whyEn": "A leading open-source reference for enterprise AI orchestration."
     },
@@ -90,8 +90,8 @@
       "highlightEn": "One of the most active self-hosted LLM frontends",
       "sourceType": "community",
       "license": null,
-      "stars": 161066,
-      "updatedAt": "2026-12-14T17:31:27.000Z",
+      "stars": 161626,
+      "updatedAt": "2026-12-19T12:00:52.000Z",
       "why": "适合作为 AI 助手与聊天 UI 的参考实现。",
       "whyEn": "A reference implementation for chat UIs and assistants."
     },
@@ -113,8 +113,8 @@
       "highlightEn": "The benchmark for generative visual workflows",
       "sourceType": "community",
       "license": "GPL-3.0",
-      "stars": 151316,
-      "updatedAt": "2026-12-14T16:33:08.000Z",
+      "stars": 152266,
+      "updatedAt": "2026-12-21T04:43:03.000Z",
       "why": "研究多模态生成与节点编排。",
       "whyEn": "Study multimodal generation and node orchestration."
     },
@@ -136,8 +136,8 @@
       "highlightEn": "The de facto standard for LLM app frameworks",
       "sourceType": "community",
       "license": "MIT",
-      "stars": 150796,
-      "updatedAt": "2026-12-14T16:54:10.000Z",
+      "stars": 151018,
+      "updatedAt": "2026-12-21T08:40:13.000Z",
       "why": "学习 Agent/工具调用工程化。",
       "whyEn": "Learn production engineering for agents and tool use."
     },
@@ -159,8 +159,8 @@
       "highlightEn": "A leading browser-agent project",
       "sourceType": "community",
       "license": "MIT",
-      "stars": 123458,
-      "updatedAt": "2026-12-14T11:26:35.000Z",
+      "stars": 124018,
+      "updatedAt": "2026-12-16T19:51:26.000Z",
       "why": "研究 Agent 与真实环境交互。",
       "whyEn": "Study agents interacting with real environments."
     },
@@ -182,8 +182,8 @@
       "highlightEn": "A production standard for inference acceleration",
       "sourceType": "community",
       "license": "Apache-2.0",
-      "stars": 98873,
-      "updatedAt": "2026-12-14T17:33:36.000Z",
+      "stars": 99243,
+      "updatedAt": "2026-12-21T09:08:16.000Z",
       "why": "研究推理性能与部署优化。",
       "whyEn": "Study inference performance and deployment optimization."
     },
@@ -205,8 +205,8 @@
       "highlightEn": "Document understanding plus traceable citations",
       "sourceType": "community",
       "license": "Apache-2.0",
-      "stars": 95543,
-      "updatedAt": "2026-12-14T13:45:03.000Z",
+      "stars": 95748,
+      "updatedAt": "2026-12-21T08:19:47.000Z",
       "why": "研究 RAG 工程质量标杆。",
       "whyEn": "A quality benchmark for RAG engineering."
     },
@@ -228,8 +228,8 @@
       "highlightEn": "Standardizing the agent tool ecosystem",
       "sourceType": "community",
       "license": null,
-      "stars": 92866,
-      "updatedAt": "2026-12-13T09:08:17.000Z",
+      "stars": 93053,
+      "updatedAt": "2026-12-21T03:41:25.000Z",
       "why": "理解 MCP 生态与工具接入。",
       "whyEn": "Understand MCP and tool integration."
     },
@@ -251,8 +251,8 @@
       "highlightEn": "A beautifully designed multi-model chat UI",
       "sourceType": "community",
       "license": null,
-      "stars": 86669,
-      "updatedAt": "2026-12-14T17:21:56.000Z",
+      "stars": 86803,
+      "updatedAt": "2026-12-21T08:59:39.000Z",
       "why": "轻奢视觉与交互设计的参考。",
       "whyEn": "A reference for light-luxury visual and interaction design."
     },
@@ -274,8 +274,8 @@
       "highlightEn": "An approachable multi-agent framework",
       "sourceType": "community",
       "license": "MIT",
-      "stars": 61872,
-      "updatedAt": "2026-12-14T17:39:04.000Z",
+      "stars": 62098,
+      "updatedAt": "2026-12-21T09:10:45.000Z",
       "why": "学习多 Agent 协作范式。",
       "whyEn": "Learn multi-agent collaboration patterns."
     },
@@ -298,7 +298,7 @@
       "sourceType": "self",
       "license": "MIT",
       "stars": null,
-      "updatedAt": "2026-12-14T17:41:57.030Z",
+      "updatedAt": "2026-12-21T09:11:00.652Z",
       "why": "个人 AI 项目成果展示位：把「持续跟踪 + 个人作品集」做成可持续运营的公域产品。",
       "whyEn": "A personal AI showcase: turn continuous tracking and a portfolio into a sustainable public product."
     }
